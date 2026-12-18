@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV — Juliana Bonguan (bonseq) | QA Automation &amp; Backend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0B1020;
+      --paper: #10182A;
+      --ink: #FFF0F7;
+      --muted: #B9A1C9;
+      --pink: #FF75B5;
+      --neon: #FF238D;
+      --sage: #8DAE9A;
+      --border: rgba(255, 117, 181, 0.3);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 3rem;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 13.5px;
+      line-height: 1.6;
+    }
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.5rem 0.95rem;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      border-radius: 5px;
+      cursor: pointer;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      background: rgba(255, 35, 141, 0.18);
+      color: var(--ink);
+    }
+    .btn-back {
+      background: transparent;
+      color: var(--muted);
+    }
+    .btn:hover {
+      border-color: var(--pink);
+    }
+    .sheet {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 2.2rem 2.4rem;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.1rem;
+      margin-bottom: 1.4rem;
+    }
+    h1 {
+      margin: 0 0 0.25rem;
+      font-size: 1.45rem;
+      color: var(--ink);
+    }
+    .role {
+      margin: 0 0 0.65rem;
+      color: var(--pink);
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem 1.1rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .meta a { color: #FFC2DD; text-decoration: none; }
+    section { margin-bottom: 1.45rem; }
+    h2 {
+      margin: 0 0 0.65rem;
+      font-size: 0.88rem;
+      letter-spacing: 0.08em;
+      color: var(--pink);
+      border-bottom: 1px dashed rgba(255, 117, 181, 0.28);
+      padding-bottom: 0.25rem;
+    }
+    .entry { margin-bottom: 1rem; }
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .entry-sub {
+      font-size: 0.78rem;
+      color: var(--sage);
+      margin-bottom: 0.3rem;
+    }
+    ul {
+      margin: 0.35rem 0 0;
+      padding-left: 1.2rem;
+    }
+    li { margin-bottom: 0.28rem; }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.55rem 1.4rem;
+      font-size: 0.8rem;
+    }
+    .skills-grid strong { color: #FFC2DD; }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #111827;
+        padding: 0;
+        font-size: 11px;
+      }
+      .toolbar { display: none; }
+      .sheet {
+        background: #ffffff;
+        border: none;
+        padding: 0;
+        max-width: 100%;
+      }
+      h1, .entry-head { color: #111827; }
+      .role, h2 { color: #be185d; border-color: #f9a8d4; }
+      .meta, .meta a { color: #374151; }
+      .entry-sub { color: #047857; }
+      .skills-grid strong { color: #111827; }
+    }
+    @media (max-width: 600px) {
+      .sheet { padding: 1.4rem 1.2rem; }
+      .skills-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="btn btn-back">← Back to Portfolio</a>
+    <button type="button" class="btn" onclick="window.print()">↓ Print / Save as PDF</button>
+  </div>
+
+  <article class="sheet">
+    <header>
+      <h1>Juliana Bonguan <span style="color:var(--pink);font-weight:500;">(bonseq)</span></h1>
+      <p class="role">QA Automation &amp; Backend Developer · Systems Engineering Student (UTN FRRe)</p>
+      <div class="meta">
+        <span>Chaco / Santa Fe, Argentina (Remote)</span>
+        <a href="mailto:julianabonguan50@gmail.com">julianabonguan50@gmail.com</a>
+        <a href="https://github.com/bonseq" target="_blank" rel="noopener noreferrer">github.com/bonseq</a>
+        <a href="https://www.linkedin.com/in/juliana-bonguan-337029310" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>01 // PROFILE</h2>
+      <p style="margin:0;">
+        3rd-year Information Systems Engineering student at Universidad Tecnológica Nacional (UTN FRRe) specializing in QA Automation (TDD, Selenium WebDriver, TestNG, pytest contract testing) and containerized Backend Development (Python, FastAPI, PostgreSQL, Docker). Committed to building verifiable, resilient software systems.
+      </p>
+    </section>
+
+    <section>
+      <h2>02 // EXPERIENCE &amp; CAPSTONE TRACKS</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span>FlyRank Backend Track — Internship Capstones</span>
+          <span style="color:var(--muted);font-weight:400;">2026</span>
+        </div>
+        <div class="entry-sub">Python 3.12 · FastAPI · PostgreSQL 16 · SQLAlchemy 2.0 · Alembic · Redis · Docker Compose · pytest</div>
+        <ul>
+          <li><strong>FlyRank Widget Platform:</strong> Built a multi-tenant embeddable lead-capture platform (one-tag <code>widget.v2.js</code>), protected public API with abuse prevention, provider fallback, JWT dashboard isolation, and clean-clone automated verification.</li>
+          <li><strong>Task API Container Stack:</strong> Executed three zero-breaking-change persistence migrations (in-memory → SQLite → PostgreSQL 16 + Redis) while keeping 31/31 pytest contract tests passing unchanged, plus <code>EXPLAIN ANALYZE</code>, health checks, and multi-stage Docker builds.</li>
+          <li><strong>DoCaT (NFC Pet Rescue Prototype):</strong> Designed and built a mobile-first NFC rescue profile system enabling zero-login WhatsApp/call actions and printable PDF rescue sheets for lost pets.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span>Digitalers 2026 — QA Testing Automation Program</span>
+          <span style="color:var(--muted);font-weight:400;">2026</span>
+        </div>
+        <div class="entry-sub">Java · Selenium WebDriver · TestNG · JUnit · Maven</div>
+        <ul>
+          <li>Implemented automated E2E web testing suites targeting ChromeDriver and FirefoxDriver using DOM locators, simulated user inputs, and structured TestNG lifecycle annotations (<code>@Test</code>, <code>@BeforeMethod</code>, <code>@AfterMethod</code>).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>03 // TECHNICAL SKILLS</h2>
+      <div class="skills-grid">
+        <div><strong>QA &amp; Testing:</strong> Selenium WebDriver, TestNG, JUnit, pytest, TDD, Contract Testing, Ruff</div>
+        <div><strong>Backend:</strong> Python 3.12, FastAPI, Java, REST APIs, JWT Auth, Haskell, C, Go</div>
+        <div><strong>Databases:</strong> PostgreSQL 16, MySQL, SQLite, Redis, SQLAlchemy 2.0, Alembic</div>
+        <div><strong>Frontend &amp; DevOps:</strong> HTML5, CSS3, JavaScript, React, Docker &amp; Compose, Linux, Git, Maven</div>
+      </div>
+    </section>
+
+    <section style="margin-bottom:0;">
+      <h2>04 // EDUCATION &amp; ACADEMIC PROJECTS</h2>
+      <div class="entry" style="margin-bottom:0;">
+        <div class="entry-head">
+          <span>Universidad Tecnológica Nacional (UTN FRRe) — Ingeniería en Sistemas de Información</span>
+          <span style="color:var(--muted);font-weight:400;">3rd Year · In Progress</span>
+        </div>
+        <ul>
+          <li><strong>OS CPU &amp; RAM Simulator (Python):</strong> CLI simulator modeling memory partitioning and CPU scheduling algorithms.</li>
+          <li><strong>JSON-to-HTML Lexer &amp; Parser (Python / PLY):</strong> Formal lexical &amp; syntactic validator compiling valid JSON into HTML.</li>
+          <li><strong>Competitive Programming &amp; Linux:</strong> Active participant focusing on data structures, algorithms, and Linux workflows.</li>
+        </ul>
+      </div>
+    </section>
+  </article>
+</body>
+</html>
