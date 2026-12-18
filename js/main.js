@@ -13,14 +13,7 @@ import {
 
 import {
   SHARED_SVG_DEFS,
-  renderHeroScene,
-  renderMobileTopArt,
-  renderMobileBottomArt,
-  renderSensuFanArt,
-  renderSkillsBranchArt,
-  renderBambooArt,
-  renderContactLanternArt,
-  renderContactBranchArt,
+  mountAllAsciiArt,
   renderProjectMiniVisual,
 } from './sakura-art.js';
 
@@ -37,18 +30,12 @@ function getNested(obj, path) {
 }
 
 /* --------------------------------------------------------------------------
-   1. Mount Bespoke Sakura SVG Illustrations
+   1. Mount Colored ASCII Art Illustrations from ./assets/*.html
    -------------------------------------------------------------------------- */
 function mountIllustrations() {
-  $('#svg-defs-mount').innerHTML = SHARED_SVG_DEFS;
-  $('#hero-scene-mount').innerHTML = renderHeroScene();
-  $('#mobile-top-art-mount').innerHTML = renderMobileTopArt();
-  $('#mobile-bottom-art-mount').innerHTML = renderMobileBottomArt();
-  $('#sensu-art-mount').innerHTML = renderSensuFanArt();
-  $('#skills-branch-mount').innerHTML = renderSkillsBranchArt();
-  $('#bamboo-art-mount').innerHTML = renderBambooArt();
-  $('#contact-lantern-mount').innerHTML = renderContactLanternArt();
-  $('#contact-branch-mount').innerHTML = renderContactBranchArt();
+  const defsMount = $('#svg-defs-mount');
+  if (defsMount) defsMount.innerHTML = SHARED_SVG_DEFS;
+  mountAllAsciiArt();
 }
 
 /* --------------------------------------------------------------------------

@@ -533,10 +533,10 @@ textarea {
 
 .hero-body {
   display: grid;
-  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
-  gap: 2.6rem;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: 2.2rem;
   align-items: center;
-  padding: 3.4rem 2.8rem;
+  padding: 3.2rem 2.6rem;
   min-height: min(620px, calc(100svh - 170px));
 }
 
@@ -795,17 +795,52 @@ textarea {
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  min-width: 0;
+  width: 100%;
 }
 
 .hero-art-frame {
   width: 100%;
-  max-width: 520px;
+  max-width: 580px;
 }
 
 .art-svg {
   display: block;
   width: 100%;
   height: auto;
+}
+
+/* ==========================================================================
+   Inline ASCII-Style SVG Artworks (loaded from ./assets/*.svg)
+   ========================================================================== */
+
+.ascii-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  filter: drop-shadow(0 0 6px rgba(255, 117, 181, 0.3));
+}
+
+.ascii-svg text {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0;
+  white-space: pre;
+  text-rendering: geometricPrecision;
+}
+
+.ascii-svg-bamboo {
+  filter: drop-shadow(0 0 6px rgba(141, 174, 154, 0.28));
+}
+
+.ascii-svg-about {
+  max-width: 470px;
+}
+
+.ascii-svg-skills {
+  max-width: 280px;
 }
 
 .hero-os-caption {
@@ -842,6 +877,8 @@ textarea {
   display: flex;
   align-items: center;
   justify-content: center;
+  min-width: 0;
+  width: 100%;
 }
 
 .sensu-svg {
@@ -965,7 +1002,7 @@ textarea {
 
 .skills-radial-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 210px minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) 280px minmax(0, 1fr);
   gap: 1.5rem;
   align-items: center;
 }
@@ -980,6 +1017,8 @@ textarea {
   display: flex;
   justify-content: center;
   align-items: center;
+  min-width: 0;
+  width: 100%;
 }
 
 .skills-branch-svg {
@@ -1224,11 +1263,11 @@ textarea {
 
 .projects-bamboo-art {
   position: absolute;
-  right: 0.25rem;
-  bottom: 0;
-  width: 155px;
+  right: 0.45rem;
+  bottom: 0.2rem;
+  width: 220px;
   pointer-events: none;
-  opacity: 0.75;
+  opacity: 0.72;
   z-index: 1;
 }
 
@@ -1485,20 +1524,20 @@ textarea {
 
 .contact-branch-corner {
   position: absolute;
-  top: 0;
-  right: 0;
-  width: 230px;
+  top: 0.25rem;
+  right: 0.35rem;
+  width: 300px;
   pointer-events: none;
-  opacity: 0.9;
+  opacity: 0.92;
 }
 
 .contact-lantern-corner {
   position: absolute;
-  bottom: 0;
-  left: 0.4rem;
-  width: 185px;
+  bottom: 0.25rem;
+  left: 0.5rem;
+  width: 200px;
   pointer-events: none;
-  opacity: 0.92;
+  opacity: 0.94;
 }
 
 .contact-card {

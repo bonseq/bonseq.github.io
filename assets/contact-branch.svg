@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670.4 472.8" width="670" height="473" role="img" aria-label="contact-branch — Contact arriba a la derecha (rama de sakura)">
+  <title>contact-branch — Contact arriba a la derecha (rama de sakura)</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&amp;display=swap');
+      text {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 0;
+        white-space: pre;
+        text-rendering: geometricPrecision;
+      }
+    </style>
+  </defs>
+  <g>
+    <text y="77.1" xml:space="preserve"><tspan x="620.8" fill="#B9A1C9">///</tspan></text>
+    <text y="92.7" xml:space="preserve"><tspan x="545.2" fill="#FF75B5">%*</tspan><tspan x="562.0" fill="#FFC2DD">%#</tspan><tspan x="578.8" fill="#FF75B5">#</tspan><tspan x="587.2" fill="#B9A1C9">/////</tspan></text>
+    <text y="108.3" xml:space="preserve"><tspan x="545.2" fill="#FF75B5">#</tspan><tspan x="553.6" fill="#FFF0F7">#*@</tspan><tspan x="578.8" fill="#FF75B5">$</tspan></text>
+    <text y="123.9" xml:space="preserve"><tspan x="503.2" fill="#B9A1C9">////</tspan><tspan x="536.8" fill="#FFC2DD">+</tspan><tspan x="545.2" fill="#FF75B5">#</tspan><tspan x="553.6" fill="#FF238D">$$</tspan><tspan x="570.4" fill="#FF75B5">%$</tspan><tspan x="587.2" fill="#E0689E">~</tspan></text>
+    <text y="139.5" xml:space="preserve"><tspan x="427.6" fill="#FF75B5">*#</tspan><tspan x="444.4" fill="#FFC2DD">*</tspan><tspan x="452.8" fill="#FF75B5">#*</tspan><tspan x="469.6" fill="#B9A1C9">////</tspan><tspan x="511.6" fill="#D49AAE">//</tspan><tspan x="562.0" fill="#FFC2DD">~</tspan></text>
+    <text y="155.1" xml:space="preserve"><tspan x="410.8" fill="#B9A1C9">-/</tspan><tspan x="427.6" fill="#FF238D">#</tspan><tspan x="436.0" fill="#FFF0F7">*#@</tspan><tspan x="461.2" fill="#FF75B5">@</tspan><tspan x="503.2" fill="#D49AAE">/</tspan></text>
+    <text y="170.7" xml:space="preserve"><tspan x="301.6" fill="#E0689E">#</tspan><tspan x="335.2" fill="#FFC2DD">#</tspan><tspan x="360.4" fill="#B9A1C9">--''__-</tspan><tspan x="419.2" fill="#FFC2DD">%</tspan><tspan x="427.6" fill="#FF75B5">%%</tspan><tspan x="444.4" fill="#FF238D">$</tspan><tspan x="452.8" fill="#FF75B5">$</tspan><tspan x="461.2" fill="#FFC2DD">*~</tspan><tspan x="486.4" fill="#D49AAE">///</tspan></text>
+    <text y="186.3" xml:space="preserve"><tspan x="301.6" fill="#FF75B5">@%</tspan><tspan x="318.4" fill="#FFF0F7">#</tspan><tspan x="326.8" fill="#FF75B5">@@</tspan><tspan x="343.6" fill="#B9A1C9">__-</tspan><tspan x="368.8" fill="#D49AAE">/</tspan><tspan x="444.4" fill="#FFC2DD">%</tspan><tspan x="486.4" fill="#D49AAE">/</tspan></text>
+    <text y="201.9" xml:space="preserve"><tspan x="167.2" fill="#FF75B5">#$@@</tspan><tspan x="226.0" fill="#B9A1C9">---''___</tspan><tspan x="293.2" fill="#FF75B5">#$</tspan><tspan x="310.0" fill="#FF238D">%</tspan><tspan x="318.4" fill="#FFF0F7">*</tspan><tspan x="326.8" fill="#FF75B5">#%%</tspan><tspan x="352.0" fill="#D49AAE">//</tspan><tspan x="469.6" fill="#D49AAE">//</tspan></text>
+    <text y="217.5" xml:space="preserve"><tspan x="49.6" fill="#B9A1C9">'''''''''''''</tspan><tspan x="158.8" fill="#FFC2DD">%</tspan><tspan x="167.2" fill="#FF75B5">#</tspan><tspan x="175.6" fill="#FFF0F7">**</tspan><tspan x="192.4" fill="#FF238D">%</tspan><tspan x="200.8" fill="#FF75B5">@</tspan><tspan x="209.2" fill="#B9A1C9">---</tspan><tspan x="310.0" fill="#FFC2DD">+</tspan><tspan x="318.4" fill="#FF75B5">$</tspan><tspan x="326.8" fill="#FFC2DD">~</tspan><tspan x="335.2" fill="#D49AAE">//</tspan><tspan x="469.6" fill="#D49AAE">/</tspan></text>
+    <text y="233.1" xml:space="preserve"><tspan x="175.6" fill="#FFC2DD">*</tspan><tspan x="184.0" fill="#FF75B5">#</tspan><tspan x="318.4" fill="#D49AAE">///</tspan><tspan x="452.8" fill="#D49AAE">//</tspan></text>
+    <text y="248.7" xml:space="preserve"><tspan x="310.0" fill="#D49AAE">//</tspan><tspan x="419.2" fill="#FFC2DD">*</tspan><tspan x="444.4" fill="#FFC2DD">*</tspan><tspan x="452.8" fill="#D49AAE">/</tspan></text>
+    <text y="264.3" xml:space="preserve"><tspan x="301.6" fill="#D49AAE">//</tspan><tspan x="419.2" fill="#FF238D">#</tspan><tspan x="427.6" fill="#FF75B5">%$@</tspan><tspan x="452.8" fill="#D49AAE">/</tspan></text>
+    <text y="279.9" xml:space="preserve"><tspan x="284.8" fill="#D49AAE">//</tspan><tspan x="402.4" fill="#FFC2DD">+</tspan><tspan x="410.8" fill="#FF75B5">*</tspan><tspan x="419.2" fill="#FF238D">@</tspan><tspan x="427.6" fill="#FFF0F7">#@</tspan><tspan x="444.4" fill="#FF238D">@</tspan><tspan x="452.8" fill="#FFC2DD">*</tspan><tspan x="461.2" fill="#E0689E">~</tspan></text>
+    <text y="295.5" xml:space="preserve"><tspan x="133.6" fill="#FF75B5">~</tspan><tspan x="142.0" fill="#FF238D">,</tspan><tspan x="234.4" fill="#FF75B5">*</tspan><tspan x="242.8" fill="#FFC2DD">%</tspan><tspan x="259.6" fill="#FF75B5">%%</tspan><tspan x="276.4" fill="#D49AAE">//</tspan><tspan x="427.6" fill="#FF75B5">@*</tspan></text>
+    <text y="311.1" xml:space="preserve"><tspan x="234.4" fill="#FF75B5">#</tspan><tspan x="242.8" fill="#FFF0F7">*#*</tspan><tspan x="268.0" fill="#FF75B5">#</tspan><tspan x="419.2" fill="#D49AAE">//</tspan></text>
+    <text y="326.7" xml:space="preserve"><tspan x="226.0" fill="#E0689E">*</tspan><tspan x="234.4" fill="#FFC2DD">#</tspan><tspan x="242.8" fill="#FF238D">%</tspan><tspan x="251.2" fill="#FF75B5">%%</tspan><tspan x="268.0" fill="#FFC2DD">#</tspan><tspan x="276.4" fill="#E0689E">*</tspan><tspan x="410.8" fill="#D49AAE">//</tspan></text>
+    <text y="342.3" xml:space="preserve"><tspan x="242.8" fill="#D49AAE">/</tspan><tspan x="251.2" fill="#E0689E">*</tspan><tspan x="402.4" fill="#D49AAE">//</tspan></text>
+    <text y="357.9" xml:space="preserve"><tspan x="377.2" fill="#FFC2DD">%</tspan><tspan x="385.6" fill="#FF75B5">%%</tspan><tspan x="402.4" fill="#FFC2DD">@</tspan></text>
+    <text y="373.5" xml:space="preserve"><tspan x="368.8" fill="#FF75B5">@#</tspan><tspan x="385.6" fill="#FFF0F7">##</tspan><tspan x="402.4" fill="#FF238D">#</tspan><tspan x="410.8" fill="#FF75B5">*</tspan><tspan x="511.6" fill="#FFC2DD">'`</tspan></text>
+    <text y="389.1" xml:space="preserve"><tspan x="385.6" fill="#FF238D">$</tspan><tspan x="394.0" fill="#FF75B5">$</tspan></text>
+  </g>
+</svg>

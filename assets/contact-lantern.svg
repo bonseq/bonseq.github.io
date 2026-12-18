@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468.8 550.8" width="469" height="551" role="img" aria-label="contact-lantern — Contact abajo a la izquierda (farol)">
+  <title>contact-lantern — Contact abajo a la izquierda (farol)</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&amp;display=swap');
+      text {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 0;
+        white-space: pre;
+        text-rendering: geometricPrecision;
+      }
+    </style>
+  </defs>
+  <g>
+    <text y="45.9" xml:space="preserve"><tspan x="234.4" fill="#FFF0F7">^</tspan></text>
+    <text y="61.5" xml:space="preserve"><tspan x="226.0" fill="#FFC2DD">/</tspan><tspan x="234.4" fill="#FF75B5">@</tspan><tspan x="242.8" fill="#FFC2DD">\</tspan></text>
+    <text y="77.1" xml:space="preserve"><tspan x="226.0" fill="#FF238D">(@)</tspan></text>
+    <text y="92.7" xml:space="preserve"><tspan x="234.4" fill="#FFC2DD">v</tspan></text>
+    <text y="108.3" xml:space="preserve"><tspan x="192.4" fill="#FFC2DD">_.</tspan><tspan x="209.2" fill="#FF75B5">--</tspan><tspan x="226.0" fill="#FFF0F7">'''</tspan><tspan x="251.2" fill="#FF75B5">--</tspan><tspan x="268.0" fill="#FFC2DD">._</tspan></text>
+    <text y="123.9" xml:space="preserve"><tspan x="167.2" fill="#FFC2DD">.</tspan><tspan x="175.6" fill="#FF75B5">-</tspan><tspan x="184.0" fill="#FFF0F7">'</tspan><tspan x="284.8" fill="#FFF0F7">'</tspan><tspan x="293.2" fill="#FF75B5">-</tspan><tspan x="301.6" fill="#FFC2DD">.</tspan></text>
+    <text y="139.5" xml:space="preserve"><tspan x="150.4" fill="#FFC2DD">.</tspan><tspan x="158.8" fill="#FFF0F7">'</tspan><tspan x="184.0" fill="#FFC2DD">.</tspan><tspan x="192.4" fill="#A86B86">:</tspan><tspan x="200.8" fill="#FFC2DD">.</tspan><tspan x="209.2" fill="#A86B86">:</tspan><tspan x="217.6" fill="#FFC2DD">.</tspan><tspan x="226.0" fill="#A86B86">:</tspan><tspan x="234.4" fill="#FFC2DD">.</tspan><tspan x="242.8" fill="#A86B86">:</tspan><tspan x="251.2" fill="#FFC2DD">.</tspan><tspan x="259.6" fill="#A86B86">:</tspan><tspan x="268.0" fill="#FFC2DD">.</tspan><tspan x="276.4" fill="#A86B86">:</tspan><tspan x="284.8" fill="#FFC2DD">.</tspan><tspan x="310.0" fill="#FFF0F7">'</tspan><tspan x="318.4" fill="#FFC2DD">.</tspan></text>
+    <text y="155.1" xml:space="preserve"><tspan x="142.0" fill="#FFC2DD">\_____________________/</tspan></text>
+    <text y="170.7" xml:space="preserve"><tspan x="167.2" fill="#FFF0F7">|</tspan><tspan x="209.2" fill="#FFF0F7">|</tspan><tspan x="259.6" fill="#FFF0F7">|</tspan><tspan x="301.6" fill="#FFF0F7">|</tspan></text>
+    <text y="186.3" xml:space="preserve"><tspan x="167.2" fill="#FFF0F7">|</tspan><tspan x="175.6" fill="#A86B86">::::</tspan><tspan x="209.2" fill="#FFF0F7">|</tspan><tspan x="217.6" fill="#A86B86">:::::</tspan><tspan x="259.6" fill="#FFF0F7">|</tspan><tspan x="268.0" fill="#A86B86">::::</tspan><tspan x="301.6" fill="#FFF0F7">|</tspan></text>
+    <text y="201.9" xml:space="preserve"><tspan x="167.2" fill="#FFF0F7">|</tspan><tspan x="175.6" fill="#A86B86">::::</tspan><tspan x="209.2" fill="#FFF0F7">|</tspan><tspan x="217.6" fill="#FFC2DD">.*</tspan><tspan x="234.4" fill="#FF238D">#</tspan><tspan x="242.8" fill="#FFC2DD">*.</tspan><tspan x="259.6" fill="#FFF0F7">|</tspan><tspan x="268.0" fill="#A86B86">::::</tspan><tspan x="301.6" fill="#FFF0F7">|</tspan></text>
+    <text y="217.5" xml:space="preserve"><tspan x="167.2" fill="#FFF0F7">|</tspan><tspan x="175.6" fill="#FF75B5">----</tspan><tspan x="209.2" fill="#FFF0F7">|#@@@#|</tspan><tspan x="268.0" fill="#FF75B5">----</tspan><tspan x="301.6" fill="#FFF0F7">|</tspan></text>
+    <text y="233.1" xml:space="preserve"><tspan x="167.2" fill="#FFF0F7">|</tspan><tspan x="175.6" fill="#A86B86">::::</tspan><tspan x="209.2" fill="#FFF0F7">|'</tspan><tspan x="226.0" fill="#FFC2DD">*</tspan><tspan x="234.4" fill="#FF238D">#</tspan><tspan x="242.8" fill="#FFC2DD">*</tspan><tspan x="251.2" fill="#FFF0F7">'|</tspan><tspan x="268.0" fill="#A86B86">::::</tspan><tspan x="301.6" fill="#FFF0F7">|</tspan></text>
+    <text y="248.7" xml:space="preserve"><tspan x="167.2" fill="#FFF0F7">|</tspan><tspan x="175.6" fill="#A86B86">::::</tspan><tspan x="209.2" fill="#FFF0F7">|</tspan><tspan x="217.6" fill="#A86B86">:::::</tspan><tspan x="259.6" fill="#FFF0F7">|</tspan><tspan x="268.0" fill="#A86B86">::::</tspan><tspan x="301.6" fill="#FFF0F7">|</tspan></text>
+    <text y="264.3" xml:space="preserve"><tspan x="167.2" fill="#FFF0F7">|</tspan><tspan x="175.6" fill="#FFC2DD">____</tspan><tspan x="209.2" fill="#FFF0F7">|</tspan><tspan x="217.6" fill="#FFC2DD">_____</tspan><tspan x="259.6" fill="#FFF0F7">|</tspan><tspan x="268.0" fill="#FFC2DD">____</tspan><tspan x="301.6" fill="#FFF0F7">|</tspan></text>
+    <text y="279.9" xml:space="preserve"><tspan x="150.4" fill="#FFC2DD">\___________________/</tspan></text>
+    <text y="295.5" xml:space="preserve"><tspan x="167.2" fill="#FFC2DD">\_______________/</tspan></text>
+    <text y="311.1" xml:space="preserve"><tspan x="200.8" fill="#FFF0F7">|</tspan><tspan x="226.0" fill="#A86B86">:</tspan><tspan x="242.8" fill="#A86B86">:</tspan><tspan x="268.0" fill="#FFF0F7">|</tspan></text>
+    <text y="326.7" xml:space="preserve"><tspan x="200.8" fill="#FFF0F7">|</tspan><tspan x="226.0" fill="#A86B86">:</tspan><tspan x="242.8" fill="#A86B86">:</tspan><tspan x="268.0" fill="#FFF0F7">|</tspan></text>
+    <text y="342.3" xml:space="preserve"><tspan x="200.8" fill="#FFF0F7">|</tspan><tspan x="226.0" fill="#A86B86">:</tspan><tspan x="242.8" fill="#A86B86">:</tspan><tspan x="268.0" fill="#FFF0F7">|</tspan></text>
+    <text y="357.9" xml:space="preserve"><tspan x="200.8" fill="#FFF0F7">|</tspan><tspan x="226.0" fill="#A86B86">:</tspan><tspan x="242.8" fill="#A86B86">:</tspan><tspan x="268.0" fill="#FFF0F7">|</tspan></text>
+    <text y="373.5" xml:space="preserve"><tspan x="200.8" fill="#FFF0F7">|</tspan><tspan x="226.0" fill="#A86B86">:</tspan><tspan x="242.8" fill="#A86B86">:</tspan><tspan x="268.0" fill="#FFF0F7">|</tspan></text>
+    <text y="389.1" xml:space="preserve"><tspan x="175.6" fill="#FFC2DD">___</tspan><tspan x="200.8" fill="#FFF0F7">|</tspan><tspan x="209.2" fill="#FFC2DD">_______</tspan><tspan x="268.0" fill="#FFF0F7">|</tspan><tspan x="276.4" fill="#FFC2DD">___</tspan></text>
+    <text y="404.7" xml:space="preserve"><tspan x="158.8" fill="#FFC2DD">/</tspan><tspan x="167.2" fill="#A86B86">:::::::::::::::::</tspan><tspan x="310.0" fill="#FFC2DD">\</tspan></text>
+    <text y="420.3" xml:space="preserve"><tspan x="150.4" fill="#FFC2DD">/___________________\</tspan></text>
+    <text y="435.9" xml:space="preserve"><tspan x="150.4" fill="#D49AAE">_.</tspan><tspan x="167.2" fill="#FF75B5">---</tspan><tspan x="192.4" fill="#D49AAE">'</tspan><tspan x="276.4" fill="#D49AAE">'</tspan><tspan x="284.8" fill="#FF75B5">---</tspan><tspan x="310.0" fill="#D49AAE">._</tspan></text>
+    <text y="451.5" xml:space="preserve"><tspan x="133.6" fill="#D49AAE">.'</tspan><tspan x="184.0" fill="#FF75B5">-</tspan><tspan x="200.8" fill="#FF75B5">-</tspan><tspan x="217.6" fill="#FF75B5">-</tspan><tspan x="234.4" fill="#FF75B5">-</tspan><tspan x="251.2" fill="#FF75B5">-</tspan><tspan x="268.0" fill="#FF75B5">-</tspan><tspan x="284.8" fill="#FF75B5">-</tspan><tspan x="326.8" fill="#D49AAE">'.</tspan></text>
+    <text y="467.1" xml:space="preserve"><tspan x="133.6" fill="#A86B86">`</tspan><tspan x="142.0" fill="#FF75B5">-</tspan><tspan x="150.4" fill="#D49AAE">._</tspan><tspan x="310.0" fill="#D49AAE">_.</tspan><tspan x="326.8" fill="#FF75B5">-</tspan><tspan x="335.2" fill="#D49AAE">'</tspan></text>
+    <text y="482.7" xml:space="preserve"><tspan x="116.8" fill="#D49AAE">.</tspan><tspan x="125.2" fill="#FF75B5">-</tspan><tspan x="133.6" fill="#D49AAE">'</tspan><tspan x="184.0" fill="#6B5B7B">~</tspan><tspan x="200.8" fill="#6B5B7B">~</tspan><tspan x="217.6" fill="#6B5B7B">~</tspan><tspan x="234.4" fill="#6B5B7B">~</tspan><tspan x="251.2" fill="#6B5B7B">~</tspan><tspan x="268.0" fill="#6B5B7B">~</tspan><tspan x="284.8" fill="#6B5B7B">~</tspan><tspan x="335.2" fill="#D49AAE">'</tspan><tspan x="343.6" fill="#FF75B5">-</tspan><tspan x="352.0" fill="#D49AAE">.</tspan></text>
+    <text y="498.3" xml:space="preserve"><tspan x="116.8" fill="#A86B86">`</tspan><tspan x="125.2" fill="#D49AAE">'</tspan><tspan x="133.6" fill="#FF75B5">-</tspan><tspan x="142.0" fill="#D49AAE">._</tspan><tspan x="318.4" fill="#D49AAE">_.</tspan><tspan x="335.2" fill="#FF75B5">-</tspan><tspan x="343.6" fill="#D49AAE">'</tspan><tspan x="352.0" fill="#A86B86">`</tspan></text>
+    <text y="513.9" xml:space="preserve"><tspan x="158.8" fill="#A86B86">`</tspan><tspan x="167.2" fill="#D49AAE">'</tspan><tspan x="175.6" fill="#FF75B5">---</tspan><tspan x="200.8" fill="#D49AAE">.._____..</tspan><tspan x="276.4" fill="#FF75B5">---</tspan><tspan x="301.6" fill="#D49AAE">'</tspan><tspan x="310.0" fill="#A86B86">`</tspan></text>
+  </g>
+</svg>
