@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 182" width="920" height="182" role="img" aria-label="whoami — Juliana Bonguan">
+  <rect x="4" y="4" width="912" height="174" rx="10" fill="#10182A" stroke="#FF75B5" stroke-opacity="0.45" stroke-width="1.15" />
+  <rect x="4" y="4" width="912" height="28" rx="10" fill="#0B1020" fill-opacity="0.82" />
+  <rect x="4" y="20" width="912" height="12" fill="#0B1020" fill-opacity="0.82" />
+  <line x1="4" y1="32" x2="916" y2="32" stroke="#B9A1C9" stroke-opacity="0.2" stroke-width="1" />
+  <circle cx="22" cy="18" r="4.2" fill="#FF6B7B" />
+  <circle cx="36" cy="18" r="4.2" fill="#F4C46B" />
+  <circle cx="50" cy="18" r="4.2" fill="#7FC89B" />
+  <text x="72" y="22" fill="#9AA6BE" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="11">bonseq@terminal:~$ cat ~/about/whoami.md</text>
+
+  <!-- Left Bio Column -->
+  <text x="26" y="60" fill="#FFC2DD" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="13" font-weight="700">Juliana Bonguan (bonseq) — QA Automation &amp; Backend Developer</text>
+  <text x="26" y="84" fill="#FFF0F7" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="12">3rd-year Information Systems Engineering student at UTN FRRe (Argentina).</text>
+  <text x="26" y="104" fill="#FFF0F7" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="12">I combine rigorous QA discipline (TDD, Selenium, TestNG, pytest contract tests)</text>
+  <text x="26" y="124" fill="#FFF0F7" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="12">with clean containerized backends in FastAPI, Django, Java microservices &amp; Docker.</text>
+  <text x="26" y="152" fill="#8DAE9A" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="11.5">[✓] FlyRank Backend Track  ·  UTN M3 Microservices  ·  Digitalers QA  ·  Linux</text>
+
+  <!-- Right Compact Neofetch Box -->
+  <rect x="646" y="46" width="248" height="114" rx="7" fill="#0B1020" fill-opacity="0.78" stroke="#B9A1C9" stroke-opacity="0.28" stroke-width="1" />
+  <text x="662" y="68" fill="#FF75B5" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">bonseq@sakura-os</text>
+  <line x1="662" y1="75" x2="878" y2="75" stroke="#FF75B5" stroke-opacity="0.25" stroke-width="1" />
+  <text x="662" y="94" fill="#FFC2DD" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="11"><tspan font-weight="700">UNI:   </tspan><tspan fill="#FFF0F7">UTN FRRe (3rd yr)</tspan></text>
+  <text x="662" y="113" fill="#FFC2DD" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="11"><tspan font-weight="700">ROLE:  </tspan><tspan fill="#FFF0F7">QA &amp; Backend Dev</tspan></text>
+  <text x="662" y="132" fill="#FFC2DD" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="11"><tspan font-weight="700">REPOS: </tspan><tspan fill="#FFF0F7">20+ public repos</tspan></text>
+  <text x="662" y="151" fill="#FFC2DD" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="11"><tspan font-weight="700">LOC:   </tspan><tspan fill="#FFF0F7">Argentina // Remote</tspan></text>
+</svg>

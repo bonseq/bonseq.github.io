@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" width="920" height="280" role="img" aria-label="bonseq // Juliana Bonguan — QA Automation &amp; Backend Developer — SAKURA_OS v2.6">
+  <title>bonseq // Juliana Bonguan — QA Automation &amp; Backend Developer</title>
+  <defs>
+    <filter id="pinkGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <radialGradient id="petalGrad" cx="50%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#FFF0F7" />
+      <stop offset="50%" stop-color="#FFC2DD" />
+      <stop offset="100%" stop-color="#FF238D" stop-opacity="0.92" />
+    </radialGradient>
+    <linearGradient id="moonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0F7" stop-opacity="0.95" />
+      <stop offset="60%" stop-color="#B9A1C9" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#FF75B5" stop-opacity="0.45" />
+    </linearGradient>
+    <radialGradient id="bgAura" cx="76%" cy="46%" r="42%">
+      <stop offset="0%" stop-color="#FF238D" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#10182A" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="gridPat" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#FF75B5" stroke-opacity="0.06" stroke-width="0.8" />
+    </pattern>
+    <g id="blossom">
+      <path d="M0,0 C-4.8,-3.5 -5.2,-9.5 -1.2,-10 L0,-8.2 L1.2,-10 C5.2,-9.5 4.8,-3.5 0,0 Z" fill="url(#petalGrad)" stroke="#FFC2DD" stroke-width="0.55" />
+      <path d="M0,0 C-4.8,-3.5 -5.2,-9.5 -1.2,-10 L0,-8.2 L1.2,-10 C5.2,-9.5 4.8,-3.5 0,0 Z" transform="rotate(72)" fill="url(#petalGrad)" stroke="#FFC2DD" stroke-width="0.55" />
+      <path d="M0,0 C-4.8,-3.5 -5.2,-9.5 -1.2,-10 L0,-8.2 L1.2,-10 C5.2,-9.5 4.8,-3.5 0,0 Z" transform="rotate(144)" fill="url(#petalGrad)" stroke="#FFC2DD" stroke-width="0.55" />
+      <path d="M0,0 C-4.8,-3.5 -5.2,-9.5 -1.2,-10 L0,-8.2 L1.2,-10 C5.2,-9.5 4.8,-3.5 0,0 Z" transform="rotate(216)" fill="url(#petalGrad)" stroke="#FFC2DD" stroke-width="0.55" />
+      <path d="M0,0 C-4.8,-3.5 -5.2,-9.5 -1.2,-10 L0,-8.2 L1.2,-10 C5.2,-9.5 4.8,-3.5 0,0 Z" transform="rotate(288)" fill="url(#petalGrad)" stroke="#FFC2DD" stroke-width="0.55" />
+      <circle cx="0" cy="0" r="1.8" fill="#FFF0F7" />
+    </g>
+    <clipPath id="winClip">
+      <rect x="6" y="6" width="908" height="268" rx="12" />
+    </clipPath>
+  </defs>
+
+  <!-- Outer Canvas & Terminal Window -->
+  <rect x="6" y="6" width="908" height="268" rx="12" fill="#10182A" stroke="#FF75B5" stroke-opacity="0.55" stroke-width="1.25" />
+
+  <g clip-path="url(#winClip)">
+    <rect x="6" y="6" width="908" height="268" fill="url(#gridPat)" />
+    <rect x="6" y="6" width="908" height="268" fill="url(#bgAura)" />
+
+    <!-- macOS / Sakura_OS Window Chrome Bar -->
+    <rect x="6" y="6" width="908" height="34" fill="#0B1020" fill-opacity="0.88" />
+    <line x1="6" y1="40" x2="914" y2="40" stroke="#B9A1C9" stroke-opacity="0.22" stroke-width="1" />
+
+    <!-- Traffic Light Dots -->
+    <circle cx="28" cy="23" r="5" fill="#FF6B7B" />
+    <circle cx="45" cy="23" r="5" fill="#F4C46B" />
+    <circle cx="62" cy="23" r="5" fill="#7FC89B" />
+
+    <!-- Window Title & Sakura Kanji -->
+    <text x="460" y="27" text-anchor="middle" fill="#9AA6BE" font-family="'JetBrains Mono', Consolas, Menlo, monospace" font-size="11.5" letter-spacing="0.4">bonseq@sakura-os: ~/github-profile</text>
+    <text x="892" y="27" text-anchor="end" fill="#FF75B5" font-family="'JetBrains Mono', 'Noto Sans JP', sans-serif" font-size="13">✿ 桜 ✿</text>
+
+    <!-- LEFT PANEL: Neon Identity Terminal Card -->
+    <g>
+      <rect x="30" y="58" width="516" height="196" rx="8" fill="#0B1020" fill-opacity="0.78" stroke="#FF75B5" stroke-width="1.4" filter="url(#pinkGlow)" />
+      <rect x="34" y="62" width="508" height="188" rx="5" fill="none" stroke="#FF75B5" stroke-opacity="0.24" stroke-width="0.9" />
+
+      <text x="52" y="92" fill="#FFF0F7" font-family="'JetBrains Mono', Consolas, Menlo, monospace" font-size="16.5" font-weight="700">
+        <tspan fill="#FF75B5">✿ </tspan>HI, I'M bonseq // QA &amp; BACKEND DEV<tspan fill="#FF75B5"> ✿</tspan>
+      </text>
+
+      <text x="52" y="111" fill="#FF75B5" fill-opacity="0.75" font-family="'JetBrains Mono', Consolas, Menlo, monospace" font-size="11.5">===================================================</text>
+
+      <text x="52" y="133" fill="#FFC2DD" font-family="'JetBrains Mono', Consolas, Menlo, monospace" font-size="12.5">Juliana Bonguan <tspan fill="#B9A1C9">|</tspan> UTN FRRe · Argentina // Remote</text>
+
+      <text x="52" y="161" fill="#FFF0F7" font-family="'JetBrains Mono', Consolas, Menlo, monospace" font-size="12">
+        <tspan fill="#FF75B5" font-weight="700">[!] </tspan>QA Automation · TDD · Selenium · TestNG · pytest
+      </text>
+
+      <text x="52" y="183" fill="#FFF0F7" font-family="'JetBrains Mono', Consolas, Menlo, monospace" font-size="12">
+        <tspan fill="#8DAE9A" font-weight="700">[&gt;] </tspan>FastAPI · Django · Java Microservices · Docker
+      </text>
+
+      <!-- Bottom Prompt Pill -->
+      <rect x="52" y="202" width="472" height="32" rx="5" fill="#141E34" stroke="#B9A1C9" stroke-opacity="0.28" stroke-width="1" />
+      <text x="66" y="222" fill="#FFF0F7" font-family="'JetBrains Mono', Consolas, Menlo, monospace" font-size="11.5">
+        <tspan fill="#FF75B5" font-weight="700">bonseq@terminal:~$</tspan> open https://bonseq.github.io/
+      </text>
+    </g>
+
+    <!-- RIGHT SCENE: Crescent Moon + Sakura Branch + Pagoda + Torii Gate -->
+    <g transform="translate(566, 46)">
+      <!-- Subtle Stars -->
+      <circle cx="28" cy="22" r="1.2" fill="#FFC2DD" opacity="0.75" />
+      <circle cx="118" cy="18" r="1.4" fill="#FFF0F7" opacity="0.8" />
+      <circle cx="305" cy="108" r="1.3" fill="#FFC2DD" opacity="0.7" />
+      <circle cx="164" cy="116" r="1.1" fill="#FFC2DD" opacity="0.65" />
+
+      <!-- Crescent Moon -->
+      <g transform="translate(56, 52)" filter="url(#pinkGlow)">
+        <path d="M8,-25 A25,25 0 1,0 24,16 A20,20 0 1,1 8,-25 Z" fill="url(#moonGrad)" stroke="#FFC2DD" stroke-width="1.1" />
+      </g>
+
+      <!-- Sweeping Sakura Branch -->
+      <g stroke-linecap="round" stroke-linejoin="round" filter="url(#pinkGlow)">
+        <path d="M336,18 C294,40 264,54 222,72 C184,88 156,96 108,108" stroke="#B9A1C9" stroke-width="2.6" fill="none" />
+        <path d="M336,18 C294,40 264,54 222,72 C184,88 156,96 108,108" stroke="#FFC2DD" stroke-width="1.1" fill="none" />
+        <path d="M276,46 C250,30 226,18 192,16" stroke="#FF75B5" stroke-width="1.7" fill="none" />
+        <path d="M220,73 C192,62 166,54 136,58" stroke="#FF75B5" stroke-width="1.5" fill="none" />
+        <path d="M254,60 C268,82 280,100 290,120" stroke="#FF75B5" stroke-width="1.5" fill="none" />
+        <path d="M196,84 C208,100 214,114 222,128" stroke="#FF75B5" stroke-width="1.3" fill="none" />
+      </g>
+
+      <!-- Sakura Blossoms -->
+      <use href="#blossom" transform="translate(308,32) scale(1.15) rotate(12)" filter="url(#pinkGlow)" />
+      <use href="#blossom" transform="translate(274,45) scale(1.0) rotate(38)" filter="url(#pinkGlow)" />
+      <use href="#blossom" transform="translate(244,28) scale(1.05) rotate(18)" filter="url(#pinkGlow)" />
+      <use href="#blossom" transform="translate(204,18) scale(0.92) rotate(52)" filter="url(#pinkGlow)" />
+      <use href="#blossom" transform="translate(234,66) scale(1.18) rotate(24)" filter="url(#pinkGlow)" />
+      <use href="#blossom" transform="translate(194,78) scale(1.02) rotate(60)" filter="url(#pinkGlow)" />
+      <use href="#blossom" transform="translate(168,60) scale(1.06) rotate(14)" filter="url(#pinkGlow)" />
+      <use href="#blossom" transform="translate(136,58) scale(0.88) rotate(34)" filter="url(#pinkGlow)" />
+      <use href="#blossom" transform="translate(152,96) scale(0.96) rotate(45)" filter="url(#pinkGlow)" />
+      <use href="#blossom" transform="translate(114,106) scale(0.84) rotate(8)" filter="url(#pinkGlow)" />
+      <use href="#blossom" transform="translate(274,90) scale(1.08) rotate(28)" filter="url(#pinkGlow)" />
+      <use href="#blossom" transform="translate(290,116) scale(0.92) rotate(14)" filter="url(#pinkGlow)" />
+      <use href="#blossom" transform="translate(222,118) scale(0.96) rotate(42)" filter="url(#pinkGlow)" />
+
+      <!-- Horizon Line -->
+      <line x1="12" y1="196" x2="328" y2="196" stroke="#FF75B5" stroke-opacity="0.45" stroke-width="1" />
+
+      <!-- Mini 3-Tier Pagoda (Left) -->
+      <g transform="translate(24, 120)" stroke="#FF75B5" stroke-width="1.15" stroke-linejoin="round" filter="url(#pinkGlow)">
+        <line x1="34" y1="0" x2="34" y2="14" stroke="#FFC2DD" />
+        <circle cx="34" cy="4" r="1.8" fill="#FF238D" stroke="#FFC2DD" stroke-width="0.7" />
+        <path d="M16,24 Q34,14 52,24 Z" fill="#10182A" stroke="#FFC2DD" />
+        <rect x="23" y="24" width="22" height="10" fill="#10182A" />
+        <path d="M10,43 Q34,33 58,43 Z" fill="#10182A" stroke="#FFC2DD" />
+        <rect x="19" y="43" width="30" height="12" fill="#10182A" />
+        <path d="M4,62 Q34,52 64,62 Z" fill="#10182A" stroke="#FFC2DD" />
+        <rect x="14" y="62" width="40" height="14" fill="#10182A" />
+        <rect x="30" y="66" width="8" height="10" fill="#FF238D" fill-opacity="0.32" stroke="#FFC2DD" />
+      </g>
+
+      <!-- Torii Gate (Center) -->
+      <g transform="translate(116, 130)" stroke="#FF75B5" stroke-width="1.25" stroke-linejoin="round" filter="url(#pinkGlow)">
+        <path d="M0,4 Q48,14 96,4 L93,11 Q48,19 3,11 Z" fill="#10182A" stroke="#FFC2DD" />
+        <rect x="10" y="22" width="76" height="5.5" rx="1" fill="#10182A" />
+        <rect x="43" y="13" width="10" height="14" fill="#10182A" stroke="#FFC2DD" />
+        <path d="M21,12 L18,66 L26,66 L28,12 Z" fill="#10182A" />
+        <path d="M75,12 L78,66 L70,66 L68,12 Z" fill="#10182A" />
+        <rect x="16" y="59" width="12" height="7" fill="#FF238D" fill-opacity="0.28" stroke="#FFC2DD" />
+        <rect x="68" y="59" width="12" height="7" fill="#FF238D" fill-opacity="0.28" stroke="#FFC2DD" />
+      </g>
+
+      <!-- Bonsai (Right) -->
+      <g transform="translate(238, 134)" stroke-linecap="round" stroke-linejoin="round">
+        <g stroke="#8DAE9A" stroke-width="1.15" fill="#10182A">
+          <path d="M16,28 C6,28 4,19 12,15 C16,9 28,10 32,16 C39,18 39,28 30,28 Z" />
+          <path d="M34,16 C26,16 25,6 34,3 C40,-2 54,0 57,7 C64,9 64,17 54,18 Z" />
+          <path d="M46,34 C40,34 39,25 46,23 C51,18 63,18 66,25 C72,27 72,34 62,34 Z" />
+        </g>
+        <circle cx="20" cy="20" r="1.9" fill="#FF75B5" />
+        <circle cx="44" cy="8" r="2.1" fill="#FFC2DD" />
+        <circle cx="56" cy="27" r="1.9" fill="#FF75B5" />
+        <path d="M39,51 C35,42 28,36 32,27 C35,21 42,18 44,14" stroke="#B9A1C9" stroke-width="2.4" fill="none" />
+        <path d="M16,51 L64,51 L59,62 L21,62 Z" fill="#10182A" stroke="#FF75B5" stroke-width="1.2" />
+        <line x1="13" y1="51" x2="67" y2="51" stroke="#FFC2DD" stroke-width="1.4" />
+      </g>
+
+      <!-- Bottom Caption -->
+      <text x="170" y="214" text-anchor="middle" fill="#FFC2DD" font-family="'JetBrains Mono', Consolas, Menlo, monospace" font-size="10.5" letter-spacing="1.2">
+        <tspan fill="#FF238D">✿ </tspan>SAKURA_OS v2.6 // bonseq<tspan fill="#FF238D"> ✿</tspan>
+      </text>
+    </g>
+  </g>
+</svg>

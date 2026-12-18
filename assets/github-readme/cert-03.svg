@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 136" width="300" height="136" role="img" aria-label="Hardware Repair Tech — TECHNICAL TITLE">
+  <rect x="3" y="3" width="294" height="130" rx="8" fill="#10182A" stroke="#FF75B5" stroke-opacity="0.5" stroke-width="1.1" />
+  <text x="16" y="24" fill="#FFC2DD" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="10" font-weight="700">2023</text>
+  <text x="284" y="24" text-anchor="end" fill="#8DAE9A" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="9.5" font-weight="700">[✓ VERIFIED]</text>
+  <text x="16" y="44" fill="#FF75B5" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="10" font-weight="600">TECHNICAL TITLE</text>
+  <text x="16" y="63" fill="#FFF0F7" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="12.5" font-weight="700">Hardware Repair Tech</text>
+  <text x="16" y="83" fill="#9AA6BE" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="10.2">PC diagnostics, component-level</text>
+  <text x="16" y="98" fill="#9AA6BE" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="10.2">troubleshooting &amp; OS setup.</text>
+  <text x="284" y="124" text-anchor="end" fill="#FF75B5" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="10" font-weight="700">[ SHOW / VER ↗ ]</text>
+</svg>

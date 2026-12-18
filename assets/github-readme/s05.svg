@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 38" width="920" height="38" role="img" aria-label="05 // Stack">
+  <rect x="0" y="0" width="920" height="38" fill="none" />
+  <text x="8" y="25" fill="#FF75B5" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="13.5" font-weight="700" letter-spacing="1.2">05</text>
+  <text x="36" y="25" fill="#B9A1C9" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="13.5" font-weight="600">//</text>
+  <text x="60" y="25" fill="#FFF0F7" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="13.5" font-weight="700" letter-spacing="1.0">STACK</text>
+  <line x1="124" y1="20" x2="882" y2="20" stroke="#FF75B5" stroke-opacity="0.35" stroke-width="1" />
+  <text x="912" y="25" text-anchor="end" fill="#FF75B5" font-family="'Noto Sans JP', sans-serif" font-size="14">技</text>
+</svg>

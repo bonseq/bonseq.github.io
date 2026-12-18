@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 136" width="300" height="136" role="img" aria-label="Backend Engineer w/ AI — FLYRANK">
+  <rect x="3" y="3" width="294" height="130" rx="8" fill="#10182A" stroke="#B9A1C9" stroke-opacity="0.35" stroke-width="1.1" stroke-dasharray="4 3" />
+  <text x="16" y="24" fill="#FFC2DD" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="10" font-weight="700">DEC 2026</text>
+  <text x="284" y="24" text-anchor="end" fill="#B9A1C9" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="9.5" font-weight="700">[◌ IN PROGRESS]</text>
+  <text x="16" y="44" fill="#FF75B5" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="10" font-weight="600">FLYRANK</text>
+  <text x="16" y="63" fill="#FFF0F7" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="12.5" font-weight="700">Backend Engineer w/ AI</text>
+  <text x="16" y="83" fill="#9AA6BE" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="10.2">FastAPI, PostgreSQL, Docker,</text>
+  <text x="16" y="98" fill="#9AA6BE" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="10.2">contract tests &amp; AI workflows.</text>
+  <text x="284" y="124" text-anchor="end" fill="#FFC2DD" font-family="'JetBrains Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="10" font-weight="700">[ SHOW / VER ↗ ]</text>
+</svg>
