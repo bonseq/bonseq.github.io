@@ -98,5 +98,13 @@ export function renderProjectMiniVisual(type) {
       </div>
     `;
   }
+  if (type === 'pulse-m3') {
+    return `
+      <div class="proj-mini-qa" aria-hidden="true">
+        <span><i class="qa-pass">PASS</i> SolicitudesContractTest · 2s SLA</span>
+        <span><i class="qa-info">AMQP</i> RabbitMQ · M6 → M3 → M4 sync</span>
+      </div>
+    `;
+  }
   return '';
 }

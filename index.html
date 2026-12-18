@@ -46,7 +46,7 @@
         <a href="#about" class="nav-link" data-section="about" data-i18n="nav.about">ABOUT</a>
         <a href="#skills" class="nav-link" data-section="skills" data-i18n="nav.skills">SKILLS</a>
         <a href="#projects" class="nav-link" data-section="projects" data-i18n="nav.projects">PROJECTS</a>
-        <a href="#activity" class="nav-link" data-section="activity" data-i18n="nav.activity">ACTIVITY</a>
+        <a href="#certifications" class="nav-link" data-section="certifications" data-i18n="nav.certs">CERTS</a>
         <a href="#contact" class="nav-link" data-section="contact" data-i18n="nav.contact">CONTACT</a>
       </nav>
 
@@ -70,7 +70,7 @@
       <a href="#about" class="mobile-nav-link" data-section="about" data-i18n="nav.about">ABOUT</a>
       <a href="#skills" class="mobile-nav-link" data-section="skills" data-i18n="nav.skills">SKILLS</a>
       <a href="#projects" class="mobile-nav-link" data-section="projects" data-i18n="nav.projects">PROJECTS</a>
-      <a href="#activity" class="mobile-nav-link" data-section="activity" data-i18n="nav.activity">ACTIVITY</a>
+      <a href="#certifications" class="mobile-nav-link" data-section="certifications" data-i18n="nav.certs">CERTS</a>
       <a href="#contact" class="mobile-nav-link" data-section="contact" data-i18n="nav.contact">CONTACT</a>
     </nav>
   </header>
@@ -303,84 +303,35 @@
     </section>
 
     <!-- ================================================================
-         06 | GITHUB ACTIVITY (Real bonseq heatmap + live API + git log)
+         06 | CERTIFICATIONS & TIMELINE (./certs/)
          ================================================================ -->
-    <section id="activity" class="section-block" aria-labelledby="activity-heading">
+    <section id="certifications" class="section-block" aria-labelledby="certs-heading">
       <div class="section-eyebrow-bar">
-        <span class="eyebrow-code" data-i18n="activity.windowLabel">06 | GITHUB ACTIVITY (github.com/bonseq)</span>
+        <span class="eyebrow-code" data-i18n="certs.windowLabel">06 | CERTIFICATIONS &amp; TIMELINE</span>
         <span class="eyebrow-rule" aria-hidden="true"></span>
       </div>
 
-      <div class="terminal-window activity-window">
+      <div class="terminal-window certs-window">
         <div class="window-chrome">
           <div class="window-dots" aria-hidden="true">
             <span class="dot dot-red"></span>
             <span class="dot dot-yellow"></span>
             <span class="dot dot-green"></span>
           </div>
-          <span class="window-title">gh status --user bonseq</span>
-          <span class="sync-badge" id="github-sync-badge">VERIFIED SNAPSHOT</span>
+          <span class="window-title">cat ~/certs/timeline.log</span>
+          <span class="window-kanji" aria-hidden="true">証</span>
         </div>
 
-        <div class="window-body activity-body">
-          <div class="activity-header-line">
-            <h2 id="activity-heading" class="activity-title">
-              06 | GITHUB ACTIVITY (<a href="https://github.com/bonseq" target="_blank" rel="noopener noreferrer">github.com/bonseq</a>)
+        <div class="window-body certs-body">
+          <div class="certs-header-row">
+            <h2 id="certs-heading" class="activity-title" data-i18n="certs.heading">
+              06 | CERTIFICATIONS TIMELINE
             </h2>
             <span class="activity-dash-rule" aria-hidden="true"></span>
+            <div class="certs-summary-pills" id="certs-summary-mount"></div>
           </div>
 
-          <!-- Heatmap Panel -->
-          <div class="heatmap-panel">
-            <div class="heatmap-scroll">
-              <div class="heatmap-months" id="heatmap-months" aria-hidden="true"></div>
-              <div class="heatmap-main">
-                <div class="heatmap-weekdays" aria-hidden="true">
-                  <span>Mon</span>
-                  <span>Wed</span>
-                  <span>Fri</span>
-                </div>
-                <div class="heatmap-grid" id="heatmap-grid" role="img" aria-label="GitHub contribution heatmap for bonseq over the past year"></div>
-              </div>
-            </div>
-
-            <div class="heatmap-legend-row">
-              <div class="heatmap-tooltip-readout" id="heatmap-readout" aria-live="polite">
-                Hover a cell to inspect daily activity
-              </div>
-              <div class="heatmap-scale">
-                <span data-i18n="activity.less">Less</span>
-                <span class="heat-swatch lvl-0"></span>
-                <span class="heat-swatch lvl-1"></span>
-                <span class="heat-swatch lvl-2"></span>
-                <span class="heat-swatch lvl-3"></span>
-                <span class="heat-swatch lvl-4"></span>
-                <span data-i18n="activity.more">More</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Contribution Summary Strip -->
-          <div class="activity-summary-box">
-            <div class="summary-primary">
-              <strong id="contrib-total">118</strong>
-              <span data-i18n="activity.contribSuffix">Contributions This Year</span>
-              <span class="summary-flower" aria-hidden="true">✿</span>
-            </div>
-            <div class="summary-meta">
-              <span><span data-i18n="activity.statRepos">Public Repos</span>: <strong id="stat-repos-val">19</strong></span>
-              <span class="meta-dot" aria-hidden="true">·</span>
-              <span><span data-i18n="activity.statCapstones">FlyRank Capstones</span>: <strong>3</strong></span>
-              <span class="meta-dot" aria-hidden="true">·</span>
-              <span><span data-i18n="activity.statFocus">Focus</span>: <strong data-i18n="activity.statFocusVal">QA + Backend</strong></span>
-            </div>
-          </div>
-
-          <!-- Console Git Log Block -->
-          <div class="git-log-box">
-            <div class="git-log-cmd" data-i18n="activity.gitLogCmd">$ git log --oneline -n 4</div>
-            <ul class="git-log-list" id="git-log-mount"></ul>
-          </div>
+          <ol class="cert-timeline" id="cert-timeline-mount"></ol>
         </div>
       </div>
     </section>

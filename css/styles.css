@@ -355,9 +355,7 @@ textarea {
 .js-reveal .section-block .skill-card,
 .js-reveal .section-block .skills-center-art,
 .js-reveal .section-block .project-card,
-.js-reveal .section-block .heatmap-panel,
-.js-reveal .section-block .activity-summary-box,
-.js-reveal .section-block .git-log-box,
+.js-reveal .section-block .cert-item,
 .js-reveal .section-block .contact-card {
   opacity: 0;
   transform: translateY(28px);
@@ -385,9 +383,7 @@ textarea {
 .js-reveal .section-block.is-visible .skill-card,
 .js-reveal .section-block.is-visible .skills-center-art,
 .js-reveal .section-block.is-visible .project-card,
-.js-reveal .section-block.is-visible .heatmap-panel,
-.js-reveal .section-block.is-visible .activity-summary-box,
-.js-reveal .section-block.is-visible .git-log-box,
+.js-reveal .section-block.is-visible .cert-item,
 .js-reveal .section-block.is-visible .contact-card {
   opacity: 1;
   transform: translateY(0);
@@ -403,24 +399,28 @@ textarea {
 .js-reveal .section-block.is-visible .about-content-col { transition-delay: 0.28s; }
 .js-reveal .section-block.is-visible .neofetch-box { transition-delay: 0.44s; }
 .js-reveal .section-block.is-visible .skills-center-art { transition-delay: 0.24s; }
-.js-reveal .section-block.is-visible .heatmap-panel { transition-delay: 0.22s; }
-.js-reveal .section-block.is-visible .activity-summary-box { transition-delay: 0.32s; }
-.js-reveal .section-block.is-visible .git-log-box { transition-delay: 0.42s; }
 .js-reveal .section-block.is-visible .contact-card { transition-delay: 0.24s; }
 
-/* Indexed stagger for repeated cards & metric boxes */
+/* Indexed stagger for repeated cards, metric boxes & certification timeline items */
 .js-reveal .section-block.is-visible .metric-box:nth-child(1),
 .js-reveal .section-block.is-visible .skill-card:nth-child(1),
-.js-reveal .section-block.is-visible .project-card:nth-child(1) { transition-delay: 0.24s; }
+.js-reveal .section-block.is-visible .project-card:nth-child(1),
+.js-reveal .section-block.is-visible .cert-item:nth-child(1) { transition-delay: 0.20s; }
 .js-reveal .section-block.is-visible .metric-box:nth-child(2),
 .js-reveal .section-block.is-visible .skill-card:nth-child(2),
-.js-reveal .section-block.is-visible .project-card:nth-child(2) { transition-delay: 0.32s; }
+.js-reveal .section-block.is-visible .project-card:nth-child(2),
+.js-reveal .section-block.is-visible .cert-item:nth-child(2) { transition-delay: 0.28s; }
 .js-reveal .section-block.is-visible .metric-box:nth-child(3),
 .js-reveal .section-block.is-visible .skill-card:nth-child(3),
-.js-reveal .section-block.is-visible .project-card:nth-child(3) { transition-delay: 0.40s; }
-.js-reveal .section-block.is-visible .project-card:nth-child(4) { transition-delay: 0.48s; }
-.js-reveal .section-block.is-visible .project-card:nth-child(5) { transition-delay: 0.56s; }
-.js-reveal .section-block.is-visible .project-card:nth-child(6) { transition-delay: 0.64s; }
+.js-reveal .section-block.is-visible .project-card:nth-child(3),
+.js-reveal .section-block.is-visible .cert-item:nth-child(3) { transition-delay: 0.36s; }
+.js-reveal .section-block.is-visible .project-card:nth-child(4),
+.js-reveal .section-block.is-visible .cert-item:nth-child(4) { transition-delay: 0.44s; }
+.js-reveal .section-block.is-visible .project-card:nth-child(5),
+.js-reveal .section-block.is-visible .cert-item:nth-child(5) { transition-delay: 0.52s; }
+.js-reveal .section-block.is-visible .project-card:nth-child(6),
+.js-reveal .section-block.is-visible .cert-item:nth-child(6) { transition-delay: 0.60s; }
+.js-reveal .section-block.is-visible .project-card:nth-child(7) { transition-delay: 0.66s; }
 
 .section-eyebrow-bar {
   display: flex;
@@ -1272,24 +1272,15 @@ textarea {
 }
 
 /* ==========================================================================
-   06 | GITHUB ACTIVITY
+   06 | CERTIFICATIONS & TIMELINE (Sakura Cyberpunk Vertical Rail)
    ========================================================================== */
 
-.sync-badge {
-  font-size: 0.66rem;
-  letter-spacing: 0.08em;
-  padding: 0.16rem 0.5rem;
-  border-radius: 999px;
-  border: 1px solid rgba(141, 174, 154, 0.45);
-  color: var(--sage-botanical);
-  background: rgba(141, 174, 154, 0.1);
-}
-
-.activity-header-line {
+.certs-header-row {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 0.8rem;
-  margin-bottom: 1.2rem;
+  gap: 0.85rem;
+  margin-bottom: 1.6rem;
 }
 
 .activity-title {
@@ -1300,212 +1291,196 @@ textarea {
   white-space: nowrap;
 }
 
-.activity-title a {
-  color: var(--pink-sakura);
-}
-
 .activity-dash-rule {
   flex: 1;
+  min-width: 40px;
   height: 1px;
   background: rgba(255, 117, 181, 0.32);
 }
 
-.heatmap-panel {
-  background: rgba(11, 16, 32, 0.72);
+.certs-summary-pills {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.cert-pill {
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
   border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-panel);
-  padding: 1.1rem 1.2rem;
-  margin-bottom: 1rem;
 }
 
-.heatmap-scroll {
-  overflow-x: auto;
-  padding-bottom: 0.35rem;
+.cert-pill-verified {
+  color: var(--sage-botanical);
+  border-color: rgba(141, 174, 154, 0.45);
+  background: rgba(141, 174, 154, 0.1);
 }
 
-.heatmap-months {
-  display: grid;
-  grid-template-columns: 32px repeat(53, 13px);
-  gap: 3px;
-  margin-bottom: 0.35rem;
-  font-size: 0.66rem;
-  color: var(--text-muted);
+.cert-pill-upcoming {
+  color: var(--pink-petal);
+  border-color: rgba(255, 117, 181, 0.36);
+  background: rgba(255, 117, 181, 0.09);
 }
 
-.heatmap-main {
-  display: flex;
-  align-items: stretch;
-  gap: 6px;
-}
-
-.heatmap-weekdays {
-  width: 26px;
-  flex-shrink: 0;
+.cert-timeline {
+  position: relative;
+  list-style: none;
+  margin: 0;
+  padding: 0.25rem 0 0.25rem 1.85rem;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  padding: 14px 0 12px;
-  font-size: 0.64rem;
-  color: var(--text-muted);
+  gap: 1rem;
 }
 
-.heatmap-grid {
+/* Glowing vertical neon rail */
+.cert-timeline::before {
+  content: '';
+  position: absolute;
+  left: 7px;
+  top: 12px;
+  bottom: 12px;
+  width: 2px;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 194, 221, 0.45) 0%,
+    var(--pink-neon) 42%,
+    var(--pink-sakura) 72%,
+    var(--sage-botanical) 100%
+  );
+  box-shadow: 0 0 10px rgba(255, 35, 141, 0.4);
+}
+
+.cert-item {
+  position: relative;
   display: grid;
-  grid-template-rows: repeat(7, 13px);
-  grid-auto-flow: column;
-  grid-auto-columns: 13px;
-  gap: 3px;
-}
-
-.heat-cell {
-  width: 13px;
-  height: 13px;
-  border-radius: 2.5px;
-  transition: transform 0.12s ease, outline 0.12s ease;
-  cursor: pointer;
-}
-
-.heat-cell:hover {
-  transform: scale(1.22);
-  outline: 1px solid var(--pink-mist);
-  z-index: 3;
-}
-
-.lvl-0 {
-  background: #192238;
-  border: 1px solid rgba(185, 161, 201, 0.08);
-}
-
-.lvl-1 {
-  background: #5E2B50;
-}
-
-.lvl-2 {
-  background: #A93877;
-}
-
-.lvl-3 {
-  background: #FF75B5;
-}
-
-.lvl-4 {
-  background: #FF238D;
-  box-shadow: 0 0 8px rgba(255, 35, 141, 0.65);
-}
-
-.heatmap-legend-row {
-  margin-top: 0.8rem;
-  display: flex;
-  flex-wrap: wrap;
+  grid-template-columns: 168px minmax(0, 1fr);
   align-items: center;
-  justify-content: space-between;
-  gap: 0.6rem;
-  font-size: 0.72rem;
-  color: var(--text-muted);
+  gap: 1.1rem;
 }
 
-.heatmap-tooltip-readout {
-  color: var(--pink-petal);
-}
-
-.heatmap-scale {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-}
-
-.heat-swatch {
-  display: inline-block;
-  width: 11px;
-  height: 11px;
+.cert-node {
+  position: absolute;
+  left: calc(-1.85rem + 2px);
+  top: 50%;
+  transform: translateY(-50%) rotate(45deg);
+  width: 12px;
+  height: 12px;
   border-radius: 2px;
+  background: var(--pink-neon);
+  border: 2px solid var(--pink-mist);
+  box-shadow: 0 0 12px rgba(255, 35, 141, 0.8);
 }
 
-.activity-summary-box {
+.cert-item.is-upcoming .cert-node {
+  background: var(--bg-window);
+  border-color: var(--pink-sakura);
+  box-shadow: 0 0 10px rgba(255, 117, 181, 0.45);
+}
+
+.cert-date-col {
+  display: flex;
+  align-items: center;
+}
+
+.cert-date {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--pink-petal);
+  background: rgba(11, 16, 32, 0.78);
+  border: 1px solid rgba(255, 117, 181, 0.28);
+  border-radius: 4px;
+  padding: 0.28rem 0.6rem;
+  white-space: nowrap;
+}
+
+.cert-item.is-upcoming .cert-date {
+  color: var(--lilac-muted);
+  border-style: dashed;
+  border-color: rgba(185, 161, 201, 0.38);
+}
+
+.cert-card {
   background: rgba(11, 16, 32, 0.72);
   border: 1px solid var(--border-pink);
   border-radius: var(--radius-panel);
-  padding: 0.95rem 1.2rem;
-  margin-bottom: 1rem;
+  padding: 1rem 1.2rem;
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.75rem;
+  gap: 1.15rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.summary-primary {
-  font-size: 0.95rem;
-  color: var(--pink-mist);
-  display: flex;
-  align-items: center;
-  gap: 0.45rem;
+.cert-item.is-upcoming .cert-card {
+  border-style: dashed;
+  border-color: rgba(185, 161, 201, 0.34);
+  background: rgba(11, 16, 32, 0.56);
 }
 
-.summary-primary strong {
-  color: var(--pink-sakura);
-  font-size: 1.08rem;
+.cert-card:hover {
+  border-color: var(--pink-sakura);
+  box-shadow: var(--glow-soft);
 }
 
-.summary-flower {
-  color: var(--pink-neon);
+.cert-card-main {
+  min-width: 0;
+  flex: 1;
 }
 
-.summary-meta {
+.cert-meta-row {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 0.55rem;
-  font-size: 0.76rem;
-  color: var(--text-muted);
+  margin-bottom: 0.3rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
 }
 
-.summary-meta strong {
-  color: var(--pink-petal);
-}
-
-.git-log-box {
-  background: rgba(11, 16, 32, 0.8);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-panel);
-  padding: 1rem 1.2rem;
-}
-
-.git-log-cmd {
-  font-size: 0.78rem;
-  color: var(--sage-botanical);
-  margin-bottom: 0.65rem;
-}
-
-.git-log-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 0.45rem;
-}
-
-.git-log-item {
-  font-size: 0.78rem;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.55rem;
-}
-
-.commit-hash {
+.cert-issuer {
   color: var(--pink-sakura);
   font-weight: 600;
 }
 
-.commit-repo {
-  color: var(--lilac-muted);
-  font-size: 0.74rem;
+.cert-status {
+  font-weight: 600;
 }
 
-.commit-msg {
+.status-verified {
+  color: var(--sage-botanical);
+}
+
+.status-upcoming {
+  color: var(--lilac-muted);
+}
+
+.cert-title {
+  margin: 0 0 0.28rem;
+  font-size: 0.94rem;
+  font-weight: 700;
   color: var(--pink-mist);
+}
+
+.cert-desc {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  max-width: 68ch;
+}
+
+.cert-card-action {
+  flex-shrink: 0;
+}
+
+.cert-show-btn {
+  padding: 0.48rem 0.9rem;
+  font-size: 0.74rem;
+  white-space: nowrap;
 }
 
 /* ==========================================================================
@@ -1853,6 +1828,28 @@ textarea {
     grid-template-columns: 1fr;
   }
 
+  .cert-timeline {
+    padding-left: 1.5rem;
+  }
+
+  .cert-item {
+    grid-template-columns: 1fr;
+    gap: 0.45rem;
+    align-items: start;
+  }
+
+  .cert-node {
+    left: calc(-1.5rem + 2px);
+    top: 12px;
+    transform: rotate(45deg);
+  }
+
+  .cert-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+  }
+
   .cmd-field {
     grid-template-columns: 1fr;
     gap: 0.2rem;
@@ -1894,9 +1891,7 @@ textarea {
   .js-reveal .section-block .skill-card,
   .js-reveal .section-block .skills-center-art,
   .js-reveal .section-block .project-card,
-  .js-reveal .section-block .heatmap-panel,
-  .js-reveal .section-block .activity-summary-box,
-  .js-reveal .section-block .git-log-box,
+  .js-reveal .section-block .cert-item,
   .js-reveal .section-block .contact-card {
     opacity: 1 !important;
     transform: none !important;

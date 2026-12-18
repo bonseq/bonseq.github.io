@@ -4,10 +4,9 @@
 
 import {
   PROFILE,
-  CONTRIBUTION_SNAPSHOT,
-  RECENT_COMMITS,
   SKILL_CATEGORIES,
   PROJECTS,
+  CERTIFICATIONS,
   I18N,
 } from './data.js';
 
@@ -20,7 +19,6 @@ import {
 let currentLang = 'en';
 let activeFilter = 'all';
 let liveRepoCount = PROFILE.publicRepos;
-let liveCommits = [...RECENT_COMMITS];
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
@@ -30,7 +28,7 @@ function getNested(obj, path) {
 }
 
 /* --------------------------------------------------------------------------
-   1. Mount Colored ASCII Art Illustrations from ./assets/*.html
+   1. Mount Inline ASCII-SVG Artworks from ./assets/*.svg
    -------------------------------------------------------------------------- */
 function mountIllustrations() {
   const defsMount = $('#svg-defs-mount');
@@ -65,7 +63,7 @@ function applyTranslations() {
   renderSkills();
   renderProjectFilters();
   renderProjects();
-  renderGitLog();
+  renderCertifications();
 }
 
 function renderMobileMetrics() {
@@ -147,7 +145,9 @@ function renderProjectFilters() {
 function renderProjects() {
   const dict = I18N[currentLang].projects;
   const filtered =
-    activeFilter === 'all' ? PROJECTS : PROJECTS.filter((p) => p.category === activeFilter);
+    activeFilter === 'all'
+      ? PROJECTS
+      : PROJECTS.filter((p) => p.categories.includes(activeFilter));
 
   $('#projects-count').textContent = `${filtered.length} / ${PROJECTS.length} REPOS`;
 
@@ -220,77 +220,55 @@ function closeProjectModal() {
 }
 
 /* --------------------------------------------------------------------------
-   5. GitHub Activity Heatmap (Real 370-day bonseq data) + Live API Refresh
+   5. Certifications Vertical Terminal Timeline (./certs/)
    -------------------------------------------------------------------------- */
-function renderHeatmap() {
-  const levelsStr = CONTRIBUTION_SNAPSHOT.levels;
-  const start = new Date(`${CONTRIBUTION_SNAPSHOT.startDate}T12:00:00Z`);
-  const grid = $('#heatmap-grid');
-  const monthsBar = $('#heatmap-months');
-  const readout = $('#heatmap-readout');
+function renderCertifications() {
+  const dict = I18N[currentLang].certs;
+  const verifiedCount = CERTIFICATIONS.filter((c) => c.status === 'verified').length;
+  const upcomingCount = CERTIFICATIONS.length - verifiedCount;
 
-  const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  const monthMarkers = new Array(53).fill('');
-  let lastMonth = -1;
+  $('#certs-summary-mount').innerHTML = `
+    <span class="cert-pill cert-pill-verified">${verifiedCount} ${dict.summaryVerified}</span>
+    <span class="cert-pill cert-pill-upcoming">${upcomingCount} ${dict.summaryUpcoming}</span>
+  `;
 
-  const cellsHtml = [];
-  for (let i = 0; i < levelsStr.length; i++) {
-    const d = new Date(start.getTime() + i * 86400000);
-    const iso = d.toISOString().slice(0, 10);
-    const lvl = Number(levelsStr[i]);
-    const weekIdx = Math.floor(i / 7);
-    const m = d.getUTCMonth();
+  $('#cert-timeline-mount').innerHTML = CERTIFICATIONS.map((cert) => {
+    const isVerified = cert.status === 'verified';
+    const badgeText = isVerified ? dict.verifiedBadge : dict.upcomingBadge;
 
-    if (m !== lastMonth && weekIdx < 53) {
-      monthMarkers[weekIdx] = monthNames[m];
-      lastMonth = m;
-    }
-
-    const intensityLabel =
-      lvl === 0
-        ? 'No recorded pushes'
-        : lvl === 1
-          ? 'Light commit activity'
-          : lvl === 2
-            ? 'Steady coding session'
-            : lvl === 3
-              ? 'High sprint activity'
-              : 'Peak FlyRank capstone sprint';
-
-    cellsHtml.push(
-      `<button type="button" class="heat-cell lvl-${lvl}" data-date="${iso}" data-lvl="${lvl}" data-desc="${intensityLabel}" aria-label="${iso}: ${intensityLabel}"></button>`
-    );
-  }
-
-  monthsBar.innerHTML = `<span></span>${monthMarkers.map((m) => `<span>${m}</span>`).join('')}`;
-  grid.innerHTML = cellsHtml.join('');
-
-  grid.addEventListener('mouseover', (e) => {
-    const cell = e.target.closest('.heat-cell');
-    if (!cell) return;
-    readout.textContent = `[${cell.dataset.date}] — ${cell.dataset.desc} (level ${cell.dataset.lvl})`;
-  });
-
-  grid.addEventListener('focusin', (e) => {
-    const cell = e.target.closest('.heat-cell');
-    if (!cell) return;
-    readout.textContent = `[${cell.dataset.date}] — ${cell.dataset.desc} (level ${cell.dataset.lvl})`;
-  });
+    return `
+      <li class="cert-item ${isVerified ? 'is-verified' : 'is-upcoming'}">
+        <span class="cert-node" aria-hidden="true"></span>
+        <div class="cert-date-col">
+          <time class="cert-date">${cert.date[currentLang]}</time>
+        </div>
+        <article class="cert-card">
+          <div class="cert-card-main">
+            <div class="cert-meta-row">
+              <span class="cert-issuer">[${cert.issuer}]</span>
+              <span class="cert-status ${isVerified ? 'status-verified' : 'status-upcoming'}">${badgeText}</span>
+            </div>
+            <h3 class="cert-title">${cert.title[currentLang]}</h3>
+            <p class="cert-desc">${cert.description[currentLang]}</p>
+          </div>
+          <div class="cert-card-action">
+            <a
+              href="${cert.file}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn cert-show-btn ${isVerified ? 'btn-primary' : 'btn-secondary'}"
+              aria-label="${dict.showBtn} — ${cert.title[currentLang]}"
+            >${dict.showBtn}</a>
+          </div>
+        </article>
+      </li>
+    `;
+  }).join('');
 }
 
-function renderGitLog() {
-  $('#git-log-mount').innerHTML = liveCommits
-    .map(
-      (c) => `
-      <li class="git-log-item">
-        <a href="${c.url}" target="_blank" rel="noopener noreferrer" class="commit-hash">[${c.sha}]</a>
-        <span class="commit-repo">${c.repo}:</span>
-        <span class="commit-msg">${c.message}</span>
-      </li>`
-    )
-    .join('');
-}
-
+/* --------------------------------------------------------------------------
+   5b. Live GitHub Repo Count Sync (updates About neofetch gracefully)
+   -------------------------------------------------------------------------- */
 async function syncGitHubLive() {
   try {
     const userRes = await fetch('https://api.github.com/users/bonseq');
@@ -298,13 +276,10 @@ async function syncGitHubLive() {
     const user = await userRes.json();
     if (typeof user.public_repos === 'number') {
       liveRepoCount = user.public_repos;
-      $('#stat-repos-val').textContent = String(liveRepoCount);
       renderAboutDetails();
     }
-    const badge = $('#github-sync-badge');
-    badge.textContent = I18N[currentLang].activity.liveSync;
   } catch {
-    // Graceful fallback: verified snapshot data is already rendered
+    // Graceful fallback: verified snapshot count is already rendered
   }
 }
 
@@ -326,14 +301,15 @@ function runTerminalCommand(rawCmd) {
   if (cmd === './init_portfolio' || cmd === 'init') {
     response =
       '[OK] Sakura_OS v2.6 initialized.\n' +
-      '[OK] Loaded 6 featured repositories from github.com/bonseq.\n' +
-      '[OK] QA checks: 31/31 FlyRank contract tests passing · Selenium/TestNG active.';
+      '[OK] Loaded 7 projects (FlyRank, UTN Uber-clone M3, Digitalers QA).\n' +
+      '[OK] Loaded 6 certifications timeline entries (./certs/).';
   } else if (cmd === 'help') {
     response =
       'Available commands:\n' +
       '  whoami        — Juliana Bonguan (bonseq) bio & role\n' +
-      '  ls projects   — list featured FlyRank, QA & UTN repos\n' +
-      '  qa            — display QA automation & testing stack\n' +
+      '  ls projects   — list featured FlyRank, Microservices & QA repos\n' +
+      '  qa --status   — display QA automation & TDD test suites\n' +
+      '  certs         — jump to certifications timeline\n' +
       '  neofetch      — jump to system metadata\n' +
       '  contact       — jump to contact form\n' +
       '  clear         — clear terminal output';
@@ -347,9 +323,13 @@ function runTerminalCommand(rawCmd) {
     response = PROJECTS.map((p) => `  • ${p.title}  ${p.tag.en}`).join('\n');
   } else if (cmd === 'qa' || cmd === 'qa --status') {
     response =
+      '[PASS] FRRe-DS/2026-02-TPI (M3): RabbitMQ M6 events + SolicitudesContractTest (2s SLA)\n' +
       '[PASS] FlyrankBackend: 31/31 pytest contract tests (PostgreSQL 16)\n' +
       '[PASS] DIGITALERS2026: Java + Selenium WebDriver + TestNG suites\n' +
       '[PASS] flyrank-capstone-widget-platform: clean-clone verified + Ruff';
+  } else if (cmd === 'certs') {
+    response = '[NAV] Scrolling to 06 | CERTIFICATIONS TIMELINE...';
+    $('#certifications').scrollIntoView({ behavior: 'smooth' });
   } else if (cmd === 'neofetch') {
     response = '[NAV] Scrolling to 03 | ABOUT ME (neofetch)...';
     $('#about').scrollIntoView({ behavior: 'smooth' });
@@ -481,7 +461,6 @@ function setupScrollReveal() {
    -------------------------------------------------------------------------- */
 function init() {
   mountIllustrations();
-  renderHeatmap();
   applyTranslations();
   setupContactForm();
   setupNavigation();

@@ -1,6 +1,8 @@
 /* ==========================================================================
    bonseq // Juliana Bonguan — Verified Portfolio Data (EN / ES)
-   Source: https://github.com/bonseq (Repos, Capstones, QA Automation, Commits)
+   Sources:
+   - https://github.com/bonseq (FlyRank Capstones, Digitalers QA, UTN repos)
+   - https://github.com/FRRe-DS/2026-02-TPI (UTN Software Dev TPI — M3 Drivers)
    ========================================================================== */
 
 export const PROFILE = {
@@ -14,54 +16,10 @@ export const PROFILE = {
   locationShort: 'argentina // remote',
   locationFull: 'Chaco / Santa Fe, Argentina (Remote)',
   osVersion: 'SAKURA_OS v2.6',
-  publicRepos: 19,
-  contributionsYear: 118,
-  flyrankCapstones: 3,
-  contractTestsPassed: '31/31',
+  publicRepos: 20,
 };
 
-// Real 370-day GitHub contribution snapshot (2025-12-14 -> 2026-12-18) from github.com/users/bonseq/contributions
-export const CONTRIBUTION_SNAPSHOT = {
-  startDate: '2025-12-14',
-  endDate: '2026-12-18',
-  totalContributions: 118,
-  levels:
-    '0000000000000000000000000000000000000000000001100000010001010001100000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000110000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000300001010000000001110000000000000000000000000000000000000000000000220310000000002304000',
-};
-
-// Real recent commits across bonseq repositories
-export const RECENT_COMMITS = [
-  {
-    sha: '67f5f76',
-    repo: 'FlyrankBackend',
-    date: '2026-12-15',
-    message: 'Chore: ignore local reference PDFs in .gitignore',
-    url: 'https://github.com/bonseq/FlyrankBackend/commit/67f5f76',
-  },
-  {
-    sha: 'df1e8e6',
-    repo: 'FlyrankBackend',
-    date: '2026-12-15',
-    message: 'Extras: Redis ping, health check, EXPLAIN ANALYZE & multi-stage Dockerfile',
-    url: 'https://github.com/bonseq/FlyrankBackend/commit/df1e8e6',
-  },
-  {
-    sha: '634df55',
-    repo: 'flyrank-capstone-widget-platform',
-    date: '2026-12-15',
-    message: 'finalizado tema de pantallas — multi-tenant widget dashboard & capture UI',
-    url: 'https://github.com/bonseq/flyrank-capstone-widget-platform/commit/634df55',
-  },
-  {
-    sha: '19a69bc',
-    repo: 'DoCat',
-    date: '2026-12-13',
-    message: 'Update English README and mobile NFC rescue profile documentation',
-    url: 'https://github.com/bonseq/DoCat/commit/19a69bc',
-  },
-];
-
-// Clean technology categories (no percentage bars, per spec)
+// Clean technology categories (no percentage bars, per UX/UI spec)
 export const SKILL_CATEGORIES = [
   {
     id: 'qa',
@@ -74,7 +32,7 @@ export const SKILL_CATEGORIES = [
       'pytest',
       'Contract Testing',
       'TDD Workflows',
-      'Ruff / Clean Lint',
+      'Ruff / CI Testing',
     ],
   },
   {
@@ -97,10 +55,11 @@ export const SKILL_CATEGORIES = [
     items: [
       'Python 3.12',
       'FastAPI',
+      'Django',
       'Java',
-      'REST APIs',
-      'JWT Auth',
-      'Haskell / C / Go',
+      'Microservices',
+      'RabbitMQ',
+      'REST APIs & JWT',
     ],
   },
   {
@@ -124,16 +83,17 @@ export const SKILL_CATEGORIES = [
       'Linux',
       'Git & GitHub CLI',
       'Maven',
-      'OpenSSH & Bash',
+      'AWS (In Progress)',
+      'Bash & OpenSSH',
     ],
   },
 ];
 
-// Real projects from github.com/bonseq + FlyRank Internship Capstones & QA Automation
+// Featured projects (7 cards -> 2+2+2+1 leaving bottom-right space open for bamboo art!)
 export const PROJECTS = [
   {
     id: 'flyrank-widget',
-    category: 'flyrank',
+    categories: ['flyrank'],
     tag: { en: '[FLYRANK · CAPSTONE]', es: '[FLYRANK · CAPSTONE]' },
     title: 'FLYRANK WIDGET PLATFORM',
     stack: ['Python 3.12', 'FastAPI', 'PostgreSQL 16', 'SQLAlchemy', 'Docker', 'pytest'],
@@ -157,8 +117,33 @@ export const PROJECTS = [
     },
   },
   {
+    id: 'uber-drivers-m3',
+    categories: ['qa', 'systems'],
+    tag: { en: '[UTN · MICROSERVICES / TDD]', es: '[UTN · MICROSERVICIOS / TDD]' },
+    title: 'M3 — DRIVERS & VEHICLES (UBER CLONE)',
+    stack: ['Java', 'Microservices', 'RabbitMQ', 'PostgreSQL', 'Docker', 'TDD / Contract Tests'],
+    repoUrl: 'https://github.com/FRRe-DS/2026-02-TPI',
+    visual: 'pulse-m3',
+    summary: {
+      en: 'Drivers & Vehicles microservice (M3) for a distributed Uber-clone built in UTN Software Development (20+ commits & merged PRs). Manages driver onboarding, document validation states, live availability sync with M4, and RabbitMQ ride events from M6 under strict TDD.',
+      es: 'Microservicio de Conductores y Vehículos (M3) para un clon distribuido de Uber en Desarrollo de Software UTN (+20 commits y PRs mergeados). Gestiona habilitación, documentación vencida, disponibilidad en mapa con M4 y eventos de viaje de M6 por RabbitMQ con TDD estricto.',
+    },
+    highlights: {
+      en: [
+        'Implemented RabbitMQ consumer for M6 trip events & CI test broker setup (PR #26)',
+        'Built driver eligibility rules: expired docs move status to OBSERVADA and remove driver from M4 offers',
+        'Unified availability flows, M1/M5 auth token integration & 2s SLA contract tests (SolicitudesContractTest)',
+      ],
+      es: [
+        'Implementación de consumo de eventos de viaje de M6 por RabbitMQ y entorno de CI de pruebas (PR #26)',
+        'Reglas de habilitación: documentación vencida pasa a OBSERVADA y M4 deja de ofrecer al conductor',
+        'Unificación de disponibilidad (PR #27), tokens con M1/M5 y contract tests de 2s en CI (SolicitudesContractTest)',
+      ],
+    },
+  },
+  {
     id: 'docat',
-    category: 'flyrank',
+    categories: ['flyrank'],
     tag: { en: '[CAPSTONE · FULL STACK]', es: '[CAPSTONE · FULL STACK]' },
     title: 'DOCAT — NFC PET RESCUE',
     stack: ['Python 3.12', 'NFC Tags', 'Mobile-First UI', 'PDF Export'],
@@ -183,7 +168,7 @@ export const PROJECTS = [
   },
   {
     id: 'flyrank-backend',
-    category: 'flyrank',
+    categories: ['flyrank', 'qa'],
     tag: { en: '[FLYRANK · QA / BACKEND]', es: '[FLYRANK · QA / BACKEND]' },
     title: 'TASK API CONTAINER STACK',
     stack: ['FastAPI', 'PostgreSQL 16', 'Redis', 'Docker Compose', '31 Contract Tests'],
@@ -208,7 +193,7 @@ export const PROJECTS = [
   },
   {
     id: 'digitalers-qa',
-    category: 'qa',
+    categories: ['qa'],
     tag: { en: '[QA AUTOMATION]', es: '[QA AUTOMATION]' },
     title: 'DIGITALERS TESTING SUITE',
     stack: ['Java', 'Selenium WebDriver', 'TestNG', 'JUnit', 'Maven'],
@@ -233,7 +218,7 @@ export const PROJECTS = [
   },
   {
     id: 'os-simulator',
-    category: 'systems',
+    categories: ['systems'],
     tag: { en: '[SYSTEMS · UTN]', es: '[SISTEMAS · UTN]' },
     title: 'OS CPU & RAM SIMULATOR',
     stack: ['Python', 'CLI', 'CPU Scheduling', 'Memory Partitioning'],
@@ -256,7 +241,7 @@ export const PROJECTS = [
   },
   {
     id: 'json-lexer-parser',
-    category: 'systems',
+    categories: ['systems'],
     tag: { en: '[COMPILERS · UTN]', es: '[COMPILADORES · UTN]' },
     title: 'JSON-TO-HTML LEXER & PARSER',
     stack: ['Python', 'PLY', 'Lexical Analysis', 'Syntax Trees', 'HTML'],
@@ -279,6 +264,100 @@ export const PROJECTS = [
   },
 ];
 
+// Certifications & Learning Timeline (images placed inside ./certs/)
+export const CERTIFICATIONS = [
+  {
+    id: 'aws',
+    status: 'upcoming',
+    date: { en: 'UPCOMING · 2027', es: 'PRÓXIMAMENTE · 2027' },
+    issuer: 'AWS · AMAZON WEB SERVICES',
+    title: {
+      en: 'AWS Cloud Certification',
+      es: 'Certificación en AWS',
+    },
+    description: {
+      en: 'Cloud infrastructure, core AWS compute/storage services, IAM security, and production deployment best practices.',
+      es: 'Arquitectura en la nube, servicios principales de AWS, seguridad IAM y despliegue de aplicaciones en producción.',
+    },
+    file: 'certs/aws-certification.png',
+  },
+  {
+    id: 'flyrank-backend-ai',
+    status: 'upcoming',
+    date: { en: 'IN PROGRESS · DEC 2026', es: 'EN CURSO · DIC 2026' },
+    issuer: 'FLYRANK',
+    title: {
+      en: 'Backend Engineer with AI',
+      es: 'Backend Engineer con IA',
+    },
+    description: {
+      en: 'Production backend architecture with FastAPI, PostgreSQL, Docker, automated contract verification, and AI-assisted engineering workflows.',
+      es: 'Ingeniería backend en producción con FastAPI, PostgreSQL, Docker, contract testing automatizado y flujos asistidos por IA.',
+    },
+    file: 'certs/flyrank-backend-ai.png',
+  },
+  {
+    id: 'flyrank-ai-fluency',
+    status: 'upcoming',
+    date: { en: 'IN PROGRESS · DEC 2026', es: 'EN CURSO · DIC 2026' },
+    issuer: 'FLYRANK',
+    title: {
+      en: 'AI Fluency',
+      es: 'AI Fluency',
+    },
+    description: {
+      en: 'Applied AI literacy, structured prompting, critical output evaluation, and integrating AI tools safely into software workflows.',
+      es: 'Uso aplicado de IA, prompting estructurado, evaluación crítica de salidas e integración responsable en flujos de ingeniería.',
+    },
+    file: 'certs/flyrank-ai-fluency.png',
+  },
+  {
+    id: 'qa-automation',
+    status: 'verified',
+    date: { en: 'OCT 2026', es: 'OCT 2026' },
+    issuer: 'QA AUTOMATION · DIGITALERS',
+    title: {
+      en: 'QA Automation & Testing',
+      es: 'Certificación en QA Automation',
+    },
+    description: {
+      en: 'Automated end-to-end web testing with Java, Selenium WebDriver, TestNG suites, JUnit assertions, and Maven project workflows.',
+      es: 'Automatización de pruebas web E2E con Java, Selenium WebDriver, suites TestNG, aserciones en JUnit y gestión con Maven.',
+    },
+    file: 'certs/qa-automation-2026.png',
+  },
+  {
+    id: 'django-informatorio',
+    status: 'verified',
+    date: { en: 'OCT 2024', es: 'OCT 2024' },
+    issuer: 'INFORMATORIO · CHACO',
+    title: {
+      en: 'Web Development with Django',
+      es: 'Desarrollo Web con Django',
+    },
+    description: {
+      en: 'Backend & full-stack Python web development using Django, MTV architecture, ORM modeling, authentication, and relational databases.',
+      es: 'Desarrollo web en Python con Django, arquitectura MTV, modelado ORM, autenticación y bases de datos relacionales.',
+    },
+    file: 'certs/django-informatorio-2024.png',
+  },
+  {
+    id: 'hardware-tech',
+    status: 'verified',
+    date: { en: '2023', es: '2023' },
+    issuer: 'TECHNICAL CERTIFICATION',
+    title: {
+      en: 'General Hardware Repair Technician',
+      es: 'Técnico Reparador de Hardware General',
+    },
+    description: {
+      en: 'PC & electronic hardware diagnostics, component-level troubleshooting, system assembly, preventive maintenance, and OS deployment.',
+      es: 'Diagnóstico de hardware, detección de fallas a nivel de componentes, armado de equipos, mantenimiento e instalación de sistemas operativos.',
+    },
+    file: 'certs/hardware-technician-2023.png',
+  },
+];
+
 // Full UI copy dictionary (EN default matching mockup / ES toggle)
 export const I18N = {
   en: {
@@ -287,52 +366,49 @@ export const I18N = {
       about: 'ABOUT',
       skills: 'SKILLS',
       projects: 'PROJECTS',
-      activity: 'ACTIVITY',
+      certs: 'CERTS',
       contact: 'CONTACT',
     },
     hero: {
       titlePrefix: "HI, I'M bonseq // QA & BACKEND DEV",
-      mobileTitleLine1: "HI, I'M bonseq //",
-      mobileTitleLine2: 'QA & BACKEND DEV',
       realNameTag: 'Juliana Bonguan · UTN Systems Engineering',
       status1: 'Ensuring software quality with TDD, Selenium & pytest',
-      status2: 'Building FastAPI, PostgreSQL & Docker architectures',
+      status2: 'Building FastAPI, Django, Microservices & Docker stacks',
       downloadCv: '↓ DOWNLOAD CV',
-      cmdHint: 'type `help`, `ls projects`, `qa`, or `neofetch` and press Enter',
     },
     mobileMetrics: [
-      { value: '19+', label: 'REPOS' },
-      { value: '118', label: 'CONTR' },
+      { value: '20+', label: 'REPOS' },
+      { value: '6', label: 'CERTS' },
       { value: '31/31', label: 'TESTS' },
     ],
     about: {
       windowLabel: '03 | ABOUT ME',
       heading: '*。°☆ ABOUT ME ☆°。*',
       p1: 'I am Juliana Bonguan (bonseq), a QA Automation & Backend Developer and 3rd-year Systems Engineering student at UTN FRRe. I combine rigorous software testing discipline with clean, containerized backend architecture.',
-      p2: 'During my FlyRank internship track and Digitalers QA training, I built multi-tenant FastAPI services, contract-tested PostgreSQL + Redis stacks, NFC rescue prototypes, and Selenium/TestNG automation suites—always focused on reliable, verifiable code.',
+      p2: 'From my FlyRank internship capstones and Digitalers QA training to distributed Java microservices with RabbitMQ & TDD at UTN—plus my Django foundation from Informatorio—I build reliable, verifiable systems.',
       metrics: [
         { value: '3RD YR', label: 'UTN ISI' },
-        { value: '19+', label: 'GITHUB REPOS' },
-        { value: '31/31', label: 'CONTRACT PASS' },
+        { value: '20+', label: 'GITHUB REPOS' },
+        { value: '6', label: 'CERTS TRACK' },
       ],
       neofetch: {
         os: 'Sakura_OS v2.6 (Linux)',
         role: 'QA Automation & Backend Dev',
         edu: 'UTN FRRe · Systems Eng.',
-        repos: '19 (github.com/bonseq)',
-        stack: 'Python · FastAPI · Java · Selenium',
+        repos: '20 (github.com/bonseq)',
+        stack: 'Python · FastAPI · Django · Java · Selenium',
       },
     },
     skills: {
       windowLabel: '04 | SKILLS / TECH STACK',
-      subtitle: 'Focused on backend reliability, automated testing, and clean Linux/Docker workflows.',
+      subtitle: 'Focused on backend reliability, automated testing, microservices, and clean Linux/Docker workflows.',
     },
     projects: {
       windowLabel: '05 | PROJECTS',
       filters: [
         { id: 'all', label: '[ALL]' },
         { id: 'flyrank', label: '[FLYRANK]' },
-        { id: 'qa', label: '[QA]' },
+        { id: 'qa', label: '[QA · TDD]' },
         { id: 'systems', label: '[UTN · SYSTEMS]' },
       ],
       inspectBtn: 'INSPECT',
@@ -340,18 +416,15 @@ export const I18N = {
       modalHighlights: 'KEY ENGINEERING & QA HIGHLIGHTS',
       modalClose: '[ ESC / CLOSE ]',
     },
-    activity: {
-      windowLabel: '06 | GITHUB ACTIVITY (github.com/bonseq)',
-      less: 'Less',
-      more: 'More',
-      contribSuffix: 'Contributions This Year',
-      statRepos: 'Public Repos',
-      statCapstones: 'FlyRank Capstones',
-      statFocus: 'Focus',
-      statFocusVal: 'QA + Backend',
-      liveSync: 'LIVE SYNC',
-      snapshotSync: 'VERIFIED SNAPSHOT',
-      gitLogCmd: '$ git log --oneline -n 4',
+    certs: {
+      windowLabel: '06 | CERTIFICATIONS & TIMELINE',
+      heading: '06 | CERTIFICATIONS TIMELINE',
+      verifiedBadge: '[✓ VERIFIED]',
+      upcomingBadge: '[◌ IN PROGRESS]',
+      summaryVerified: 'Verified',
+      summaryUpcoming: 'In Progress / Upcoming',
+      showBtn: 'SHOW ↗',
+      folderHint: 'Certificates directory: ./certs/',
     },
     contact: {
       windowLabel: '07 | CONTACT',
@@ -378,52 +451,49 @@ export const I18N = {
       about: 'SOBRE MÍ',
       skills: 'SKILLS',
       projects: 'PROYECTOS',
-      activity: 'ACTIVIDAD',
+      certs: 'CERTIFICADOS',
       contact: 'CONTACTO',
     },
     hero: {
       titlePrefix: 'HOLA, SOY bonseq // QA & BACKEND DEV',
-      mobileTitleLine1: 'HOLA, SOY bonseq //',
-      mobileTitleLine2: 'QA & BACKEND DEV',
       realNameTag: 'Juliana Bonguan · Ing. en Sistemas UTN',
       status1: 'Asegurando calidad de software con TDD, Selenium y pytest',
-      status2: 'Construyendo arquitecturas con FastAPI, PostgreSQL y Docker',
+      status2: 'Construyendo FastAPI, Django, Microservicios y Docker',
       downloadCv: '↓ DESCARGAR CV',
-      cmdHint: 'escribí `help`, `ls projects`, `qa` o `neofetch` y presioná Enter',
     },
     mobileMetrics: [
-      { value: '19+', label: 'REPOS' },
-      { value: '118', label: 'CONTR' },
+      { value: '20+', label: 'REPOS' },
+      { value: '6', label: 'CERTS' },
       { value: '31/31', label: 'TESTS' },
     ],
     about: {
       windowLabel: '03 | SOBRE MÍ',
       heading: '*。°☆ SOBRE MÍ ☆°。*',
       p1: 'Soy Juliana Bonguan (bonseq), Desarrolladora Backend & QA Automation y estudiante de 3er año de Ingeniería en Sistemas de Información en la UTN FRRe. Combino disciplina en testing de software con arquitecturas backend limpias y dockerizadas.',
-      p2: 'Durante mi pasantía en el Backend Track de FlyRank y mi formación en Digitalers QA, construí plataformas multi-tenant en FastAPI, stacks PostgreSQL + Redis validados con contract tests, prototipos NFC y suites de automatización en Selenium/TestNG.',
+      p2: 'Desde mis capstones en FlyRank y certificación QA hasta el desarrollo de microservicios distribuidos en Java con RabbitMQ y TDD en UTN—sumado a mi base en Django con Informatorio—me enfoco en sistemas fiables y verificables.',
       metrics: [
         { value: '3ER AÑO', label: 'UTN ISI' },
-        { value: '19+', label: 'REPOS GITHUB' },
-        { value: '31/31', label: 'TESTS PASS' },
+        { value: '20+', label: 'REPOS GITHUB' },
+        { value: '6', label: 'CERTIFICADOS' },
       ],
       neofetch: {
         os: 'Sakura_OS v2.6 (Linux)',
         role: 'QA Automation & Backend Dev',
         edu: 'UTN FRRe · Ing. Sistemas',
-        repos: '19 (github.com/bonseq)',
-        stack: 'Python · FastAPI · Java · Selenium',
+        repos: '20 (github.com/bonseq)',
+        stack: 'Python · FastAPI · Django · Java · Selenium',
       },
     },
     skills: {
       windowLabel: '04 | SKILLS / TECH STACK',
-      subtitle: 'Enfocada en fiabilidad backend, automatización de pruebas y flujos en Linux/Docker.',
+      subtitle: 'Enfocada en fiabilidad backend, automatización de pruebas, microservicios y flujos Linux/Docker.',
     },
     projects: {
       windowLabel: '05 | PROYECTOS',
       filters: [
         { id: 'all', label: '[TODOS]' },
         { id: 'flyrank', label: '[FLYRANK]' },
-        { id: 'qa', label: '[QA]' },
+        { id: 'qa', label: '[QA · TDD]' },
         { id: 'systems', label: '[UTN · SISTEMAS]' },
       ],
       inspectBtn: 'VER DETALLE',
@@ -431,18 +501,15 @@ export const I18N = {
       modalHighlights: 'PUNTOS CLAVE DE INGENIERÍA & QA',
       modalClose: '[ ESC / CERRAR ]',
     },
-    activity: {
-      windowLabel: '06 | ACTIVIDAD GITHUB (github.com/bonseq)',
-      less: 'Menos',
-      more: 'Más',
-      contribSuffix: 'Contribuciones este año',
-      statRepos: 'Repos públicos',
-      statCapstones: 'Capstones FlyRank',
-      statFocus: 'Enfoque',
-      statFocusVal: 'QA + Backend',
-      liveSync: 'EN VIVO',
-      snapshotSync: 'DATOS VERIFICADOS',
-      gitLogCmd: '$ git log --oneline -n 4',
+    certs: {
+      windowLabel: '06 | CERTIFICADOS & LÍNEA DE TIEMPO',
+      heading: '06 | LÍNEA DE TIEMPO DE CERTIFICADOS',
+      verifiedBadge: '[✓ VERIFICADO]',
+      upcomingBadge: '[◌ EN CURSO]',
+      summaryVerified: 'Verificados',
+      summaryUpcoming: 'En curso / Próximos',
+      showBtn: 'VER ↗',
+      folderHint: 'Carpeta de certificados: ./certs/',
     },
     contact: {
       windowLabel: '07 | CONTACTO',
