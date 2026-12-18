@@ -463,6 +463,33 @@ function setupNavigation() {
 }
 
 /* --------------------------------------------------------------------------
+   8b. Progressive Upward Scroll-Reveal Observer
+   -------------------------------------------------------------------------- */
+function setupScrollReveal() {
+  document.documentElement.classList.add('js-reveal');
+  const sections = $$('.section-block');
+
+  const revealObserver = new IntersectionObserver(
+    (entries, obs) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-visible');
+        obs.unobserve(entry.target);
+      });
+    },
+    { threshold: 0.14, rootMargin: '0px 0px -60px 0px' }
+  );
+
+  sections.forEach((sec) => revealObserver.observe(sec));
+
+  // Immediately glide in the hero on initial paint
+  requestAnimationFrame(() => {
+    const hero = $('#home');
+    if (hero) hero.classList.add('is-visible');
+  });
+}
+
+/* --------------------------------------------------------------------------
    9. Global Event Wiring & Boot
    -------------------------------------------------------------------------- */
 function init() {
@@ -471,6 +498,7 @@ function init() {
   applyTranslations();
   setupContactForm();
   setupNavigation();
+  setupScrollReveal();
   syncGitHubLive();
 
   // Language switcher
